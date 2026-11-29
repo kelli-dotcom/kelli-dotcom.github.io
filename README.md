@@ -8,7 +8,7 @@ The live site for Kelli Reeves-Jennings — founder of CRTA Tech Solutions and C
 
 - `index.html` — the live home page.
 - `worth-knowing/` — the blog articles.
-- `pro-vault.html` — the CRTA Pro Vault page.
+- `pro-vault.html` — the Built Already sales page.
 - `feather-mark.svg` — the site mark.
 - `docs/START_HERE.md` — where everything lives and where to start.
 
