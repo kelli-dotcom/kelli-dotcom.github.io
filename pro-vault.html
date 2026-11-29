@@ -364,7 +364,7 @@
       *, *::before, *::after { transition-duration: .01ms !important; }
     }
   
-    /* Feather Themes — 12 flagships from feather-themes, mapped onto this
+    /* Feather Themes — 15 flagships from feather-themes, mapped onto this
        site's original Calm Forest variables so the whole original design
        (layout, buttons, sections) recolours. Sandstone is the default. */
     [data-theme="sandstone"]{ --bg:#f5f2eb; --paper:#fffdf9; --ink:#1c1917; --muted:#57534e; --line:#d6cfc2; --forest:#1c1917; --forest-2:#047857; --rust:#047857; --rust-soft:#ece3d3; --mint:#e9e1cf; --gold:#e5b95e; --credentials-bg:#173f35; --credentials-ink:#f5fbf8; --credentials-sub:#e2ece8; --credentials-accent:#f2b69f; --credentials-card:rgba(255,255,255,.09); --credentials-border:rgba(255,255,255,.16); --shadow:0 18px 60px rgba(20,48,40,.12); }
@@ -379,11 +379,14 @@
     [data-theme="catppuccin"]{ --bg:#1e1e2e; --paper:#313244; --ink:#cdd6f4; --muted:#a6adc8; --line:#45475a; --forest:#cdd6f4; --forest-2:#a6e3a1; --rust:#a6e3a1; --rust-soft:#2c4630; --mint:#383a52; --gold:#e5b95e; --credentials-bg:#cdd6f4; --credentials-ink:#1e1e2e; --credentials-sub:#45475a; --credentials-accent:#166534; --credentials-card:rgba(30,30,46,.08); --credentials-border:rgba(30,30,46,.16); --shadow:0 18px 60px rgba(0,0,0,.4); }
     [data-theme="dracula"]{ --bg:#1e1f29; --paper:#282a36; --ink:#f8f8f2; --muted:#bd93f9; --line:#44475a; --forest:#f8f8f2; --forest-2:#50fa7b; --rust:#50fa7b; --rust-soft:#234d31; --mint:#343746; --gold:#e5b95e; --credentials-bg:#f8f8f2; --credentials-ink:#1e1f29; --credentials-sub:#44475a; --credentials-accent:#15803d; --credentials-card:rgba(30,31,41,.08); --credentials-border:rgba(30,31,41,.16); --shadow:0 18px 60px rgba(0,0,0,.4); }
     [data-theme="nord"]{ --bg:#2e3440; --paper:#3b4252; --ink:#eceff4; --muted:#d8dee9; --line:#4c566a; --forest:#eceff4; --forest-2:#88c0d0; --rust:#88c0d0; --rust-soft:#33586a; --mint:#434c5e; --gold:#e5b95e; --credentials-bg:#eceff4; --credentials-ink:#2e3440; --credentials-sub:#4c566a; --credentials-accent:#0e7490; --credentials-card:rgba(46,52,64,.08); --credentials-border:rgba(46,52,64,.16); --shadow:0 18px 60px rgba(0,0,0,.35); }
+    [data-theme="espresso"]{ --bg:#17100a; --paper:#251a11; --ink:#f5ebe1; --muted:#c9ab8d; --line:#3d2c1d; --forest:#f5ebe1; --forest-2:#d08a4e; --rust:#d08a4e; --rust-soft:#3a2a1a; --mint:#2e2115; --gold:#e5b95e; --credentials-bg:#f5ebe1; --credentials-ink:#17100a; --credentials-sub:#3d2c1d; --credentials-accent:#92400e; --credentials-card:rgba(23,16,10,.07); --credentials-border:rgba(23,16,10,.16); --shadow:0 18px 60px rgba(0,0,0,.4); }
+    [data-theme="rosewood"]{ --bg:#1d1216; --paper:#2b1b21; --ink:#f9ecef; --muted:#d6a8b5; --line:#4d2f3a; --forest:#f9ecef; --forest-2:#e5989b; --rust:#e5989b; --rust-soft:#4a2b33; --mint:#3d2830; --gold:#e5b95e; --credentials-bg:#f9ecef; --credentials-ink:#1d1216; --credentials-sub:#4d2f3a; --credentials-accent:#8c3a44; --credentials-card:rgba(29,18,22,.07); --credentials-border:rgba(29,18,22,.16); --shadow:0 18px 60px rgba(0,0,0,.4); }
+    [data-theme="heaven"]{ --bg:#fdfaf3; --paper:#ffffff; --ink:#1c1917; --muted:#57534e; --line:#e6dccb; --forest:#1c1917; --forest-2:#b45309; --rust:#b45309; --rust-soft:#fde8d4; --mint:#f3ead9; --gold:#e5b95e; --credentials-bg:#451a03; --credentials-ink:#fffbeb; --credentials-sub:#e6dccb; --credentials-accent:#fcd34d; --credentials-card:rgba(255,255,255,.09); --credentials-border:rgba(255,255,255,.16); --shadow:0 18px 60px rgba(69,26,3,.10); }
 
     /* Feather theme picker — top bar only */
     .jump-nav { flex-wrap:wrap; align-items:center; }
     .nav-picker { display:inline-flex; align-items:center; gap:16px; }
-    .nav-picker .feather-mark { height:48px; width:auto; display:block; }
+    .nav-picker .feather-mark { height:48px; width:auto; display:block; color:var(--ink); }
     .nav-picker label { font-size:.84rem; font-weight:700; white-space:nowrap; }
     .nav-picker select {
       min-height:44px; font:inherit; font-size:.88rem; font-weight:700;
@@ -435,7 +438,30 @@
     <a href="index.html#credentials">Credentials</a>
     <a href="index.html#contact">Contact</a>
     <span class="nav-picker">
-      <img class="feather-mark" src="feather-mark.svg" alt="" aria-hidden="true">
+      <svg class="feather-mark" xmlns="http://www.w3.org/2000/svg" viewBox="136 12 240 492" width="240" height="492" aria-hidden="true">
+  <defs>
+    <clipPath id="vaneClip">
+      <path d="M256,16 C330,110 372,210 356,320 C342,410 300,452 256,462 C212,452 170,410 156,320 C140,210 182,110 256,16 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#vaneClip)">
+    <rect x="120" y="16" width="272" height="38" fill="#10b981"/>
+    <rect x="120" y="54" width="272" height="38" fill="#be5a74"/>
+    <rect x="120" y="92" width="272" height="38" fill="#0f766e"/>
+    <rect x="120" y="130" width="272" height="38" fill="#e5989b"/>
+    <rect x="120" y="168" width="272" height="38" fill="#a78bfa"/>
+    <rect x="120" y="206" width="272" height="38" fill="#7dcfff"/>
+    <rect x="120" y="244" width="272" height="38" fill="#a6e3a1"/>
+    <rect x="120" y="282" width="272" height="38" fill="#50fa7b"/>
+    <rect x="120" y="320" width="272" height="38" fill="#34d399"/>
+    <rect x="120" y="358" width="272" height="38" fill="#88c0d0"/>
+    <rect x="120" y="396" width="272" height="34" fill="#059669"/>
+    <rect x="120" y="430" width="272" height="38" fill="#047857"/>
+  </g>
+  <path d="M256,16 C330,110 372,210 356,320 C342,410 300,452 256,462 C212,452 170,410 156,320 C140,210 182,110 256,16 Z" fill="none" stroke="currentColor" stroke-width="4"/>
+  <path d="M256,16 L256,500" stroke="currentColor" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <path d="M256,462 L256,500" stroke="currentColor" stroke-width="9" stroke-linecap="round" fill="none"/>
+</svg>
       <label for="theme-select-nav">feather-themes</label>
       <select id="theme-select-nav" aria-label="Preview a Feather theme">
         <option value="sandstone" selected>Sandstone</option>
@@ -450,6 +476,9 @@
         <option value="catppuccin">Catppuccin</option>
         <option value="dracula">Dracula</option>
         <option value="nord">Nord</option>
+        <option value="espresso">Espresso</option>
+        <option value="rosewood">Rosewood</option>
+        <option value="heaven">Heaven</option>
         <option value="auto">Auto — day / night</option>
       </select>
     </span>
@@ -541,7 +570,7 @@
   </main>
 
 <script>
-    // Feather theme picker — top bar only, 12 flagships + Auto, preview only
+    // Feather theme picker — top bar only, 15 flagships + Auto, preview only
     (function () {
       var THEMES = {
         "sandstone":     { mode:"light" },
@@ -555,7 +584,10 @@
         "tokyo-night":   { mode:"dark" },
         "catppuccin":    { mode:"dark" },
         "dracula":       { mode:"dark" },
-        "nord":          { mode:"dark" }
+        "nord":          { mode:"dark" },
+        "espresso":      { mode:"dark" },
+        "rosewood":      { mode:"dark" },
+        "heaven":        { mode:"light" }
       };
       var root = document.documentElement;
       var selectNav = document.getElementById("theme-select-nav");
