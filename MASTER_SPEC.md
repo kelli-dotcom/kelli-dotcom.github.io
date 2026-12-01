@@ -1,37 +1,76 @@
-# Master Spec
+# Site Spec — kelli-dotcom.github.io
 
-This is the master spec for every repo and project in this universe. It
-says what a repo must be, what a project spec must hold, and what a skill
-must do. A new repo starts from this spec. A new project gets its own
-tailored spec that follows it. Nothing ships that does not meet it.
+This is the spec for the live site repo. It says what this repo must be
+and what the site must do. The seed template it started from lives in
+repoverse-master; this file is the site version of it, filled in from
+the repo's own docs.
 
-## What a repo is
+## What this repo is
 
-- One repo, one project, one job. A repo that does two jobs gets split.
-- A repo is either a kit or a product. A kit is public and MIT, and anyone
-  can use it. A product is private and proprietary, all rights reserved,
-  and it is sold, not given away. The owner picks one per repo before it
-  is published. The template does not decide it.
-- A repo starts from this master. It copies the standard files, then adds
-  its own spec and its own skills. It never starts empty.
+- One repo, one project, one job: the live site at
+  https://kelli-dotcom.github.io. A repo that does two jobs gets split.
+- A public site repo. The site is public; the product code it links to
+  (Built Already) stays private unless the owner says public.
+- This repo IS the live site. Every file on `main` is served. A push
+  here is a publish. Nothing here is a draft copy.
+
+## What the site is
+
+- The home page (`index.html`, `index.css`, `index.js`) for Kelli
+  Reeves-Jennings — founder of CRTA Tech Solutions and CRTA Kidz.
+- The Tech Worth Knowing blog under `worth-knowing/` — articles with
+  their own `.css` beside them (and a `.js` when one needs it).
+- The Built Already sales page (`pro-vault.html`, with `pro-vault.css`).
+- The site mark (`feather-mark.svg`) and the Google verification file
+  (`googled6b7f35386fbd10e.html`).
+
+## What it does, and what it does NOT do
+
+- It publishes articles and the sales page, and nothing else. It is a
+  static site. No server, no database, no build step.
+- It never renames `pro-vault.html`. The live URL is
+  `kelli-dotcom.github.io/pro-vault.html`, and renaming it breaks the
+  link every buyer already has.
+- It never publishes a draft. A file with `-draft` in the name stays a
+  draft until the owner says, in exact words, to drop `-draft` from
+  the name.
+- It never changes a live article's file name. The file name is the
+  live URL. A rename is a broken link.
+- Agent work here touches docs, templates, and skills only — unless the
+  owner approves a live page change in exact words first. See
+  `skills/site-publish/SKILL.md`.
 
 ## The standard files
 
-Every repo carries the standard files from this master: the README, the
-agent contract, the license, the ignore list, the env example, the
-changelog, the handoff, the mistakes log, the llms map, the contributing
-guide, the package file, the manifest, the why, the feather standard, the
-security note, the code of conduct, the verify script, the new-repo script,
-the start-here spec, the example, the agent-etiquette skill, the repo-audit
-skill, the skill-use skill, the likeness-gate skill, the nation model, the routes map, the smoke
-test, the pull request template, the issue template, and
-the CI workflow. The check is `node tests/smoke.test.mjs`. It must pass.
+Every repo carries the standard files from the master: the README, the
+agent contract, the ignore list, the env example, the changelog, the
+handoff, the mistakes log, the llms map, the contributing guide, the
+manifest, the why, the feather standard, the security note, the code of
+conduct, the verify script, the new-repo script, the start-here spec,
+the example, the agent-etiquette skill, the repo-audit skill, the
+skill-use skill, the likeness-gate skill, the site-publish skill, the
+nation model, the routes map, the smoke test, the pull request
+template, and the issue template. The check is
+`node tests/smoke.test.mjs`. It must pass.
+
+This repo has no `package.json` and no `LICENSE` file. The verify
+script does not require them. The CI workflow
+(`.github/workflows/ci.yml`) is staged, not live — the push credential
+cannot write under `.github/workflows/`, so the owner adds it by hand
+in the GitHub app. Until then it is not in the required-files list.
+
+## Entry points
+
+- State: `HANDOFF.md`, `mistakes.md`, `llms.txt`, `CHANGELOG.md`
+- Spec: `docs/START_HERE.md`
+- Check: `node tests/smoke.test.mjs`
+- Skill: `skills/agent-etiquette/SKILL.md`
 
 ## The master rules
 
 - Propose first, build only after explicit approval. An information
-  request is never build approval. Show the exact wording first, wait for
-  the yes, then build.
+  request is never build approval. Show the exact wording first, wait
+  for the yes, then build.
 - One bit at a time. Build one piece, test it, report it, then move on.
 - Define first. No layout, no app, no feature is built without a brief
   first: the feature list, the style guide, one job per screen, and the
@@ -59,47 +98,20 @@ the CI workflow. The check is `node tests/smoke.test.mjs`. It must pass.
 - A theme file stays under 8 KB.
 - A kit engine stays under 6 KB.
 - A single theme's CSS stays under 400 bytes.
-- The master template stays under 60 KB total.
 - Contrast: text at 4.5:1 for AA and 7:1 for AAA, muted text at 4.5:1
   for AA. Measure text against the surface it sits on, and take the
   worst case.
 
-## A per-project spec
-
-Every project gets its own tailored spec, in its own repo. It lives in
-`design-spec/` and it is named for the project. It holds:
-
-- The idea in one line, and who it is for.
-- What it does, and what it does not do.
-- The feature list, in order.
-- The style guide: colours, type, spacing, and the one shape rule.
-- One job per screen, and the states each screen can be in.
-- The budgets it must meet, and the checks that prove them.
-- What is out of scope, named plainly, so it is never built by accident.
-
-The project spec is approved in exact words before anything is built from
-it. A spec that is only a draft is marked draft, and nothing is built from
-a draft.
-
 ## Skills
 
 - A skill is one job, written plain, under 8 KB, with zero dependencies.
-- Shared skills live in this master, in `skills/`. A new repo from the
-  master gets them all. The shared skills are agent-etiquette, repo-audit,
-  skill-use, and likeness-gate.
+- Shared skills live in this master, in `skills/`. The shared skills are
+  agent-etiquette, repo-audit, skill-use, and likeness-gate.
 - Per-project skills live in the project repo, in `skills/`, named for
-  the job they do. A skill that belongs to one project never goes in the
-  master. A skill that two projects need is proposed for the master first.
+  the job they do. This repo's own skill is site-publish: changing the
+  live site without breaking a live URL or publishing a draft.
 - A skill never names the owner. It says "the owner approves", never a
   person's name. A buyer becomes the owner of their own copy.
-
-## Direction
-
-- Apps are built from the repo pieces. An app pulls in the shared kits.
-  The kits stay standalone and never pull in an app. No app code ever
-  goes into a kit repo.
-- A repo that overlaps the master is checked against the master before
-  anything new is added to it.
 
 ## Before a launch or a sale
 

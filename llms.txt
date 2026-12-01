@@ -1,6 +1,6 @@
-# [Your project name]
+# kelli-dotcom.github.io
 
-> [One line: what it does, and who it is for.]
+> The live site — the home page, the Tech Worth Knowing blog, and the Built Already sales page.
 
 ## Agent Entry Points (All Models)
 
@@ -10,12 +10,15 @@
 - `docs/START_HERE.md` — The one-page spec.
 - `CHANGELOG.md` — Update briefing. Read before updating.
 - `skills/agent-etiquette/SKILL.md` — Shared behaviour rules for AI agents.
+- `skills/site-publish/SKILL.md` — The skill for changing the live site.
 
 ## Key Paths
 
-- `src/` — Project code (create it when the project needs it).
-- `docs/START_HERE.md` — Spec template.
-- `examples/example.md` — One tiny working example.
+- `index.html`, `index.css`, `index.js` — The live home page.
+- `worth-knowing/` — The Tech Worth Knowing blog articles. Each article is an `.html` file with its own `.css` beside it (and a `.js` when it needs one). A file with `-draft` in the name is a draft, not published.
+- `pro-vault.html` — The Built Already sales page. Never rename it — the live URL breaks.
+- `feather-mark.svg` — The site mark.
+- `scripts/verify.mjs` — The check. Run it before reporting.
 - `tests/smoke.test.mjs` — The one smoke test.
 
 ## Verification Command

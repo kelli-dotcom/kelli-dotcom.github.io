@@ -4,6 +4,24 @@ All updates are opt-in. Nothing updates on its own. A dev reads this file
 first, then chooses whether to update, and stays on the old version for
 as long as they want.
 
+## 0.1.2 — 2026-12-01
+
+What changed in this release:
+
+- Filled in `llms.txt` with the real site entry points and paths.
+- Filled in `MASTER_SPEC.md` as the site spec.
+- Added `scripts/verify.mjs` and `tests/smoke.test.mjs`. The check is `node tests/smoke.test.mjs`.
+- Added the site skill `skills/site-publish/SKILL.md` — publishing an article and updating the sales page without breaking a live URL or publishing a draft.
+- CI (`.github/workflows/ci.yml`) is staged, not live — it has to be added by hand in the GitHub app.
+
+What breaks in 0.1.2:
+
+- Nothing breaking.
+
+What a dev should check before updating:
+
+- Read this entry first, then update only if they want the new bits.
+
 ## 0.1.1 — 2026-11-28
 
 What changed in this release:
