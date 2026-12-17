@@ -426,7 +426,7 @@ set();if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches)setInter
           <a class="button secondary" href="#sources">See the verified details</a>
         </div>
       </div>
-    <div class="signal"><img src="assets/transit-royale-hero.webp?v=tad-darker" alt="Cartoon illustration of Kelli’s husband checking his phone at a bus stop as a bus approaches" style="object-position:72% center"></div></header>
+    <div class="signal"><video class="article-motion" data-article-motion muted loop playsinline preload="metadata" poster="assets/transit-royale-hero.webp?v=tad-darker" aria-label="Cartoon illustration of Kelli’s husband checking his phone at a bus stop as a bus approaches" style="object-position:72% center"><source src="assets/transit-royale-10s-20261217.mp4" type="video/mp4"></video></div></header>
 
     <div class="page article-grid">
       <aside class="toc" aria-label="Article contents">
@@ -559,5 +559,5 @@ set();if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches)setInter
 
     }());
   </script>
-</body>
+<style>.article-motion{display:block;width:100%;height:100%;object-fit:cover}figure .article-motion{height:auto;aspect-ratio:4/3}</style><script>(function(){var v=document.querySelectorAll("video[data-article-motion]");if(!v.length)return;var still=window.matchMedia("(prefers-reduced-motion: reduce)").matches||(navigator.connection&&navigator.connection.saveData);if(still){v.forEach(function(x){x.removeAttribute("autoplay");x.pause()});return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.play().catch(function(){})}else{e.target.pause()}})},{threshold:.35});v.forEach(function(x){io.observe(x)})})();</script></body>
 </html>
