@@ -76,18 +76,22 @@ function ratio(a,b){var l=[lum(a),lum(b)].sort(function(p,q){return q-p});return
 /* Contrast adjustment: push each foreground toward black or white, whichever
    reaches 4.55:1 against every surface it sits on. Runs every blend, so
    dawn/dusk midpoints and panel pairs (bottom CTA included) stay readable. */
-function adjust(c,surfaces){var ex=[[0,0,0],[255,255,255]],e,t,cand;
+function adjust(c,surfaces,target){target=target||4.55;var ex=[[0,0,0],[255,255,255]],e,t,cand;
 for(e=0;e<2;e++){for(t=0;t<=1.001;t+=0.02){cand=mix(c,ex[e],t);
-if(surfaces.every(function(s){return ratio(cand,s)>=4.55}))return cand}}
+if(surfaces.every(function(s){return ratio(cand,s)>=target}))return cand}}
 return ratio(ex[0],surfaces[0])>ratio(ex[1],surfaces[0])?ex[0]:ex[1]}
 function set(){var d=new Date(),h=d.getHours()+d.getMinutes()/60,i=0;
 while(i<A.length-2&&h>=A[i+1][0])i++;
 var t=(h-A[i][0])/(A[i+1][0]-A[i][0]),v={},k;
+/* Dawn/dusk switch cleanly at midpoint: blending night into light passes
+   through a mid-luminance background where no text color can contrast. */
+if((A[i][1]===N)!==(A[i+1][1]===N))t=t<0.5?0:1;
 for(k in N)v[k]=mix(rgb(A[i][1][k]),rgb(A[i+1][1][k]),t);
 ["paper","soft","lime"].forEach(function(s){v[s]=mix(v[s],v.bg,0.6)});
-v.ink=adjust(v.ink,[v.bg,v.paper,v.soft,v.lime]);
-v.muted=adjust(v.muted,[v.bg,v.paper,v.soft]);
-v.teal=adjust(v.teal,[v.paper]);
+v.ink=adjust(v.ink,[v.bg,v.paper,v.soft,v.lime],7);
+v.muted=adjust(v.muted,[v.bg,v.paper,v.soft],5.5);
+v.reddark=adjust(v.reddark,[v.bg,v.paper,v.soft],4.55);
+v.teal=adjust(v.teal,[v.paper],4.55);
 var r=document.documentElement.style;
 r.setProperty("--bg",css(v.bg));r.setProperty("--paper",css(v.paper));
 r.setProperty("--card",css(v.paper));r.setProperty("--ink",css(v.ink));
