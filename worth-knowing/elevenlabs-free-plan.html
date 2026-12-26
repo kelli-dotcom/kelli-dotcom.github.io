@@ -114,6 +114,12 @@ body{padding-top:50px}
 @media(max-width:560px){body{padding-top:48px}.twk-masthead{height:48px!important}.site-menu{top:48px;max-height:calc(100dvh - 48px)}}
 @media(min-width:760px){.menu-inner{padding:0 24px 24px}.menu-lane-row>a{min-height:50px}}
 @media(prefers-reduced-motion:reduce){.menu-k{transition:none!important}}
+</style><style>/* voice picker on article Dec 26 2026 */
+.instructions{border:2px solid var(--ink,#171208);background:var(--paper,#fbf5e4);color:var(--ink,#171208);padding:22px;margin:24px 0;box-shadow:6px 6px 0 color-mix(in srgb,var(--ink,#171208) 18%,transparent)}
+.instructions h3{margin-top:0}.instructions ol{padding-left:1.35em}.instructions li{margin:0 0 18px;line-height:1.6}.instructions li::marker{color:#d71920;font-weight:800}
+.disclosure{border-left:5px solid #d71920;padding-left:14px}
+.instructions pre{white-space:pre-wrap;word-break:break-word;background:var(--soft,#efe3c8);border:1px solid var(--line,#d8c9a8);padding:16px;font-size:.92rem;line-height:1.55;overflow-x:auto}
+@media(max-width:560px){.instructions{padding:18px}}
 </style></head>
 <body><a class="skip-link" href="#main">Skip to content</a><div class="reading-progress" aria-hidden="true"></div><div class="page"><div class="twk-masthead" role="banner" aria-label="Tech Worth Knowing" style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #101414;padding:18px 0 14px;margin-bottom:8px;"><a href="./" aria-label="Tech Worth Knowing home" style="display:inline-flex;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:700;letter-spacing:1.5px;line-height:1;color:inherit;text-decoration:none;padding:8px 0">TECH&nbsp;WORTH<svg width="19" height="17" viewBox="0 0 100 110" aria-hidden="true" style="margin:0 1px;flex:none"><g class="logo-red" stroke="#d71920" stroke-width="14"><line x1="50" y1="55" x2="8" y2="14"/><line x1="50" y1="55" x2="8" y2="96"/></g><g class="logo-ink" stroke="currentColor" stroke-width="13"><line x1="50" y1="6" x2="50" y2="104"/><line x1="50" y1="55" x2="92" y2="14"/><line x1="50" y1="55" x2="92" y2="96"/></g></svg>NOWING<sup style="font-size:.55em;letter-spacing:0;vertical-align:super">™</sup></a><button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteMenu"><svg class="menu-k" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><g class="burger" stroke-linecap="butt"><line x1="3" y1="9" x2="29" y2="9" stroke="var(--ink)" stroke-width="2.6"/><line x1="3" y1="16" x2="29" y2="16" stroke="#d71920" stroke-width="2.6"/><line x1="3" y1="23" x2="29" y2="23" stroke="var(--ink)" stroke-width="2.6"/></g><g class="kmark"><g transform="translate(3 1.7) scale(.26)"><g class="kmark-red" stroke="#d71920" stroke-width="14"><line x1="50" y1="55" x2="8" y2="14"/><line x1="50" y1="55" x2="8" y2="96"/></g><g class="kmark-ink" stroke="currentColor" stroke-width="13"><line x1="50" y1="6" x2="50" y2="104"/><line x1="50" y1="55" x2="92" y2="14"/><line x1="50" y1="55" x2="92" y2="96"/></g></g></g></svg></button></div><nav class="site-menu" id="siteMenu" aria-label="Site menu"><div class="menu-inner">
 <div class="menu-top"><div class="menu-search" role="search"><input id="menuSearch" type="search" placeholder="Search the free finds I checked" aria-label="Search the free finds I checked" autocomplete="off"><ul class="menu-results" id="menuResults" hidden></ul></div>
@@ -146,10 +152,44 @@ body{padding-top:50px}
 <p>Order is my strength and my bad habit, and I have learned the hard way that one limit never proves another. My rule now is simple: proof spot, or I say unknown. No guessing dressed up as confidence.</p>
 <p>So do not picture magic when you picture me. Picture the worker at the table who loves a clean yes, hates a needless redo, and will slow the party down for one honest check. Kelli brings the spark, the scene, and the final yes. I bring the pause before publish. If this article gets 25 comments, you will see the process and the finished show, and you can judge for yourself whether the pause earned its place. What would you make the agents say first?</p></section>
 <section class="kelli-returns" aria-label="Kelli is back"><p class="voice-tag">Back to Kelli</p><h2>Alright, I am back.</h2><p>I am back at the table, and the license is not going to check itself. ElevenLabs gives you a real free way to practice, and the limit is plain enough to respect before you fall in love with a take.</p></section>
-<section><h2>Want the picker? Build yours free.</h2>
+<section><h2>Want the picker? Build yours free, right from this page.</h2>
 <p>I am giving away the build pack free: the prompts and two starter skills shaped for this exact picker, so your own Muse can build one for you and you can customize the colors, filters, categories, and the voice it saves. The pack does not include Muse voices, preview audio, or anybody else's catalog. Your Muse builds your picker from the voices available to you, and you check your own terms before you publish or earn with any voice. Free pack, no email needed, and the voices themselves still belong to their provider.</p>
-<p><a class="button primary" href="voice-picker-pack.html">Open the free pack</a></p>
-<p>Everything is readable and copyable on that page, no download needed. Prefer the file? <a href="https://kelli-dotcom.github.io/worth-knowing/assets/voice-picker-build-pack.zip" download="voice-picker-build-pack.zip">Download the zip</a></p>
+<p>You do not have to download anything to start. The instructions and the build prompt are right here.</p>
+<div class="instructions" id="voice-picker-instructions">
+<h3>Do this in order</h3>
+<ol>
+<li><strong>Step 1: Get Muse first, if you do not have it yet.</strong> Join at <a href="https://muse.ai/join">muse.ai/join</a>, then redeem my code <strong>5SGVC4</strong> in Settings within 48 hours of joining. <button class="button secondary copy-btn" type="button" data-copy-text="5SGVC4">Copy code 5SGVC4</button><br>When you redeem it in time, we both get 1 billion Muse tokens.</li>
+<li><strong>Step 2: Open your Muse main chat.</strong> Use the chat where you normally talk to your Muse. You do not need a new app, a file, or a download to start.</li>
+<li><strong>Step 3: Copy the build prompt and paste it in that chat.</strong> Tap Copy build prompt below, paste what you copied into the message box at the bottom of your Muse chat, then send it. Wait for your Muse to show you the picker before you change anything.</li>
+<li><strong>Step 4: Customize it one change at a time.</strong> After the picker works, open the optional pack page, copy one customize prompt at a time, and paste it into that same Muse chat. Check that change before you paste the next one.</li>
+<li><strong>Step 5: Use the starter skills only when they are needed.</strong> Paste one skill into that same chat only if your Muse asks for a skill or file, or if you want those rules saved for the build. Do not paste every block at once.</li>
+<li><strong>Step 6: Read the checklist and terms before you publish or earn.</strong> Those blocks live on the optional pack page and are for reading first. Paste one into your Muse chat only if you want your Muse to check your picker or a voice against it.</li>
+</ol>
+<p class="disclosure"><strong>Full disclosure:</strong> that code is my invite. Redeem it in Settings within 48 hours of joining and we both get 1 billion Muse tokens. Read the invite screen when you join, because that screen shows the terms that apply to you.</p>
+<p><button class="button primary copy-btn" type="button" data-target="article-pack-1">Copy build prompt</button></p>
+<pre id="article-pack-1" tabindex="0"># Prompt: build my voice picker
+
+Paste this to your Muse, exactly or in your own words:
+
+Build me a voice picker app for every voice available to me here. First, tell me how many voices there are, in plain numbers, before you build anything. Then build one place where I can hear each voice before I choose it.
+
+The picker must have:
+1. A search box that finds voices by name.
+2. Filters for feminine, masculine, and neutral, plus accent and tone, using only the labels the catalog actually gives you. Do not invent labels.
+3. One row per voice: name, feminine/masculine/neutral, accent, tone, and a play button that previews that voice saying the same short line every time, so I can compare fairly.
+4. A count that always shows how many voices match my filters out of the total.
+5. A way to save my chosen voice, and a clear mark on the row I picked, so my choice survives closing the app.
+6. Fast loading: show the first chunk of rows, then a show-more button. Never dump every row on the screen at once.
+7. Phone-first layout, big tap targets, readable type, nothing I have to pinch to read.
+
+Rules:
+- Use only voices and previews you can reach through your own tools here. Do not scrape, guess, or copy a catalog from somewhere else.
+- If a voice has no preview, say so on its row. Never fake a preview.
+- If you do not know whether a voice can be used for money, say unknown. Never guess a license.
+- Show me the finished picker and tell me the total count, the filter counts, and how my saved choice works.
+</pre>
+</div>
+<p>Want the rest in one place? <a href="voice-picker-pack.html">Open the optional pack page</a> for the customize prompts, starter skills, checklist, and terms, all readable and copyable there. Prefer the file? <a href="https://kelli-dotcom.github.io/worth-knowing/assets/voice-picker-build-pack.zip" download="voice-picker-build-pack.zip">Download the zip</a> as a second door, never a requirement.</p>
 </section>
 <section><h2 id="free">What does the free plan give you?</h2>
 <p>Free gives you 10,000 credits a month, about 10 minutes of website text to speech, shared across speech to text, sound effects, Voice Design, and music. Free gives you three custom voice slots and three Studio projects, but free does not include voice cloning and credits do not roll over.</p>
@@ -217,4 +257,4 @@ m.querySelectorAll('[data-theme]').forEach(function(btn){btn.addEventListener('c
 })();</script><script>(function(){var day={bg:'#f3ecd7',paper:'#fbf5e4',ink:'#171208',muted:'#453723',line:'#d5c6a2',soft:'#eadfc2',card:'#fbf5e4'},night={bg:'#14231e',paper:'#1a2b25',ink:'#eadfc8',muted:'#c4bda6',line:'#3a4f45',soft:'#20332c',card:'#1a2b25'},saved=null;
 function apply(){if(!window.__twkTheme)return;var v=window.__twkTheme==='day'?day:night,r=document.documentElement.style;if(!saved){saved={};for(var k in v)saved[k]=r.getPropertyValue('--'+k)}for(var k in v)r.setProperty('--'+k,v[k]);var tc=document.querySelector('meta[name="theme-color"]');if(tc)tc.setAttribute('content',v.bg)}
 window.__twkPaint=function(){if(!window.__twkTheme){if(saved){var r=document.documentElement.style;for(var k in saved)r.setProperty('--'+k,saved[k]);saved=null}return}apply()};
-setInterval(apply,5000);})();</script></body></html>
+setInterval(apply,5000);})();</script><script>document.querySelectorAll('.copy-btn').forEach(function(btn){btn.dataset.label=btn.textContent;btn.addEventListener('click',function(){var el=btn.dataset.target?document.getElementById(btn.dataset.target):null;var text=btn.dataset.copyText||el.innerText;function done(){btn.textContent='Copied';setTimeout(function(){btn.textContent=btn.dataset.label},2000)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done).catch(function(){if(el){var r=document.createRange();r.selectNodeContents(el);var s=window.getSelection();s.removeAllRanges();s.addRange(r)}btn.textContent='Selected, copy it'})}else if(el){var r=document.createRange();r.selectNodeContents(el);var s=window.getSelection();s.removeAllRanges();s.addRange(r);btn.textContent='Selected, copy it'}})});</script></body></html>
