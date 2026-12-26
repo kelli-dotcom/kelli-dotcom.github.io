@@ -222,7 +222,7 @@ html[data-contrast="light-words"] .compare-cell:first-child span::before{backgro
 .menu-top{position:sticky;top:0;z-index:3;background:var(--mf);padding:20px 0 14px;border-bottom:1px solid var(--ml)}
 .menu-hello{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
 .menu-hello p{margin:0;font:italic 600 clamp(1.25rem,4.6vw,1.7rem)/1.25 Georgia,"Times New Roman",serif;color:var(--mc);max-width:20ch}
-.menu-hello p em{color:#ff5a5f;font-style:italic}
+.menu-hello p em{color:#d71920;font-style:italic}
 .menu-close{flex:none;min-height:44px;padding:10px 2px;background:none;border:0;color:var(--mc);font:600 .95rem/1 "Public Sans",system-ui,sans-serif;cursor:pointer;border-bottom:2px solid #d71920}
 .menu-search{margin-top:16px}
 .menu-search label{display:block;font:600 .8rem/1.4 "Public Sans",system-ui,sans-serif;letter-spacing:.04em;color:var(--mm);margin-bottom:8px}
@@ -247,7 +247,7 @@ html[data-contrast="light-words"] .compare-cell:first-child span::before{backgro
 .menu-lane.active .menu-lane-row>a{color:#fff!important}
 .menu-lane.active .menu-lane-row>a::before{content:"";flex:none;width:5px;height:1.15em;background:#d71920}
 .menu-lane.active .here{font:600 .72rem/1.3 "Public Sans",system-ui,sans-serif;letter-spacing:.06em;color:var(--mm);text-transform:uppercase}
-.menu-plus{flex:none;width:52px;height:52px;background:none;border:0;color:#ff5a5f;font:300 2.1rem/1 "Public Sans",system-ui,sans-serif;cursor:pointer}
+.menu-plus{flex:none;width:52px;height:52px;background:none;border:0;color:#d71920;font:300 2.1rem/1 "Public Sans",system-ui,sans-serif;cursor:pointer}
 .menu-plus:hover,.menu-plus:focus-visible{color:#fff;outline:2px solid #d71920;outline-offset:-2px}
 .menu-sub{list-style:none;margin:0;padding:0 0 16px 26px}
 .menu-sub[hidden]{display:none}
@@ -265,13 +265,34 @@ html[data-contrast="light-words"] .compare-cell:first-child span::before{backgro
 @keyframes menuRise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 @media(min-width:760px){.menu-inner{padding:0 34px 64px}.menu-lane-row>a{min-height:76px}}
 @media(prefers-reduced-motion:reduce){.site-menu.open .menu-lane,.site-menu.open .menu-small,.site-menu.open .menu-email{animation:none!important}}
+</style><style>/* menu simplify Dec 26 2026: calm, one hello, no clutter, red locked */
+.site-menu.open .menu-lane,.site-menu.open .menu-small,.site-menu.open .menu-email{animation:none!important}
+.menu-inner{width:min(680px,100%);padding:0 22px 40px}
+.menu-top{padding:16px 0 12px}
+.menu-hello{align-items:center}
+.menu-hello p{font-size:1.08rem;line-height:1.3;max-width:none;white-space:nowrap}
+.menu-hello p em{color:#d71920}
+.menu-close{min-height:44px;padding:10px 2px;border:0;border-bottom:2px solid #d71920;border-radius:0;background:none}
+.menu-search{margin-top:12px}
+.menu-search input{min-height:48px;padding:11px 14px}
+.menu-theme{flex-wrap:nowrap;gap:6px;margin-top:10px}
+.menu-theme span{font-size:.75rem;flex:none}
+.menu-theme button{min-height:44px;padding:8px 12px;font-size:.82rem;white-space:nowrap}
+.menu-lane-row>a{min-height:52px;padding:10px 2px;font-size:clamp(1.3rem,5vw,1.65rem);font-weight:700}
+.menu-lane.active .menu-lane-row>a::before{height:1em}
+.menu-small{padding:14px 2px 2px;gap:6px 26px}
+.menu-small a{font-size:.98rem}
+.menu-email{margin-top:14px;padding:16px 18px}
+.menu-email strong{font-size:1.15rem}
+.menu-email span{font-size:.92rem;margin-top:3px}
+@media(min-width:760px){.menu-lane-row>a{min-height:56px}.menu-inner{padding:0 34px 48px}}
 </style></head><body><div id="scrollProgress" aria-hidden="true"></div><main class="page"><article><div class="twk-masthead" role="banner" aria-label="Tech Worth Knowing" style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #101414;padding:18px 0 14px;margin-bottom:8px;"><a href="./" aria-label="Tech Worth Knowing home" style="display:inline-flex;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:700;letter-spacing:1.5px;line-height:1;color:inherit;text-decoration:none;padding:8px 0">TECH&nbsp;WORTH<svg width="19" height="17" viewBox="0 0 100 110" aria-hidden="true" style="margin:0 1px;flex:none"><g class="logo-red" stroke="#d71920" stroke-width="14"><line x1="50" y1="55" x2="8" y2="14"/><line x1="50" y1="55" x2="8" y2="96"/></g><g class="logo-ink" stroke="currentColor" stroke-width="13"><line x1="50" y1="6" x2="50" y2="104"/><line x1="50" y1="55" x2="92" y2="14"/><line x1="50" y1="55" x2="92" y2="96"/></g></svg>NOWING<sup style="font-size:.55em;letter-spacing:0;vertical-align:super">™</sup></a><button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteMenu"><svg class="menu-k" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><g class="burger" stroke-linecap="butt"><line x1="3" y1="9" x2="29" y2="9" stroke="var(--ink)" stroke-width="2.6"/><line x1="3" y1="16" x2="29" y2="16" stroke="#d71920" stroke-width="2.6"/><line x1="3" y1="23" x2="29" y2="23" stroke="var(--ink)" stroke-width="2.6"/></g><g class="kmark"><g transform="translate(3 1.7) scale(.26)"><g class="kmark-red" stroke="#d71920" stroke-width="14"><line x1="50" y1="55" x2="8" y2="14"/><line x1="50" y1="55" x2="8" y2="96"/></g><g class="kmark-ink" stroke="currentColor" stroke-width="13"><line x1="50" y1="6" x2="50" y2="104"/><line x1="50" y1="55" x2="92" y2="14"/><line x1="50" y1="55" x2="92" y2="96"/></g></g></g></svg></button></div><nav class="site-menu" id="siteMenu" aria-label="Site menu"><div class="menu-inner">
-<div class="menu-top"><div class="menu-hello"><p>Pull up a chair, friend. <em>What are you looking for?</em></p><button class="menu-close" id="menuClose" type="button">Close</button></div>
-<div class="menu-search" role="search"><label for="menuSearch">Search the free finds I already checked</label><input id="menuSearch" type="search" placeholder="Try free training, voices, taxes, library card" autocomplete="off"><ul class="menu-results" id="menuResults" hidden></ul></div>
-<div class="menu-theme" role="group" aria-label="Page light"><span>Page light</span><button type="button" data-theme="day" aria-pressed="false">Day</button><button type="button" data-theme="auto" aria-pressed="true">Follows your day</button><button type="button" data-theme="night" aria-pressed="false">Night</button></div></div>
-<ul class="menu-lanes"><li class="menu-lane"><div class="menu-lane-row"><a href="./">Home</a></div></li><li class="menu-lane"><div class="menu-lane-row"><a href="./#free-courses-and-certificates">Browse Finds</a><button class="menu-plus" type="button" aria-expanded="false" aria-controls="sub-browse-finds" aria-label="Show Browse Finds finds">+</button></div><ul class="menu-sub" id="sub-browse-finds" hidden><li><a href="./#free-courses-and-certificates">Learn Free</a></li><li><a href="./#run-your-business">Build Free</a></li><li><a href="./#create-without-paying-first">Create Free</a></li><li><a href="./#keep-your-money">Save Money</a></li></ul></li><li class="menu-lane"><div class="menu-lane-row"><a href="./#free-courses-and-certificates" title="Free Online Courses and Certificates">Learn Free</a><button class="menu-plus" type="button" aria-expanded="false" aria-controls="sub-learn-free" aria-label="Show Learn Free finds">+</button></div><ul class="menu-sub" id="sub-learn-free" hidden><li><a href="verizon-free-ai-training.html">Nobody shouted about this free AI training. I checked the fine print.</a></li><li><a href="hubspot-academy-free-school.html">HubSpot Academy Free School, Checked</a></li><li><a href="datacamp-free-data-skills.html">ChatGPT can teach you data. So why does DataCamp exist?</a></li><li><a href="wgu-transfer-credits.html">Before WGU, check your transfer credits first</a></li><li><a href="library-card-doors.html">Your library card already paid for classes, movies, and books. Check the doors.</a></li></ul></li><li class="menu-lane active"><div class="menu-lane-row"><a href="./#run-your-business" title="Free Business Tools">Build Free<span class="here">You are here</span></a><button class="menu-plus" type="button" aria-expanded="false" aria-controls="sub-build-free" aria-label="Show Build Free finds">+</button></div><ul class="menu-sub" id="sub-build-free" hidden><li><a href="bolt-new-free-plan-build-before-you-feel-ready.html">You do not need to know how yet. You need to know it has to be you.</a></li><li><a href="hubspot-free-tools.html">Business owners, test your form before your customers do</a></li><li><a href="hubspot-free-limits-starter-price.html">HubSpot Free Limits and Starter Price, Checked</a></li><li><a href="hubspot-free-checklist.html">HubSpot Free Checklist: check these three things first</a></li></ul></li><li class="menu-lane"><div class="menu-lane-row"><a href="./#create-without-paying-first" title="Free AI and Creator Tools">Create Free</a><button class="menu-plus" type="button" aria-expanded="false" aria-controls="sub-create-free" aria-label="Show Create Free finds">+</button></div><ul class="menu-sub" id="sub-create-free" hidden><li><a href="elevenlabs-free-plan.html">My agents needed voices. Free would not let me publish.</a></li></ul></li><li class="menu-lane"><div class="menu-lane-row"><a href="./#keep-your-money" title="Ways to Save Money Online">Save Money</a><button class="menu-plus" type="button" aria-expanded="false" aria-controls="sub-save-money" aria-label="Show Save Money finds">+</button></div><ul class="menu-sub" id="sub-save-money" hidden><li><a href="cash-app-taxes-free.html">Cash App Taxes says free. I checked where free stops.</a></li><li><a href="transit-royale-in-philly.html">Transit Royale, free if you cannot afford it</a></li><li><a href="library-card-doors.html">Your library card already paid for classes, movies, and books. Check the doors.</a></li></ul></li></ul>
+<div class="menu-top"><div class="menu-hello"><p>Pull up a chair, <em>friend.</em></p><button class="menu-close" id="menuClose" type="button">Close</button></div>
+<div class="menu-search" role="search"><input id="menuSearch" type="search" placeholder="Search the free finds I checked" aria-label="Search the free finds I checked" autocomplete="off"><ul class="menu-results" id="menuResults" hidden></ul></div>
+<div class="menu-theme" role="group" aria-label="Page light"><span>Page light</span><button type="button" data-theme="day" aria-pressed="false">Day</button><button type="button" data-theme="auto" aria-pressed="true">Auto</button><button type="button" data-theme="night" aria-pressed="false">Night</button></div></div>
+<ul class="menu-lanes"><li class="menu-lane"><div class="menu-lane-row"><a href="./">Home</a></div></li><li class="menu-lane"><div class="menu-lane-row"><a href="./#free-courses-and-certificates">Browse Finds</a></div></li><li class="menu-lane"><div class="menu-lane-row"><a href="./#free-courses-and-certificates" title="Free Online Courses and Certificates">Learn Free</a></div></li><li class="menu-lane active"><div class="menu-lane-row"><a href="./#run-your-business" title="Free Business Tools">Build Free</a></div></li><li class="menu-lane"><div class="menu-lane-row"><a href="./#create-without-paying-first" title="Free AI and Creator Tools">Create Free</a></div></li><li class="menu-lane"><div class="menu-lane-row"><a href="./#keep-your-money" title="Ways to Save Money Online">Save Money</a></div></li></ul>
 <div class="menu-small"><a href="./about.html">About</a><a href="./contact.html">Contact</a></div>
-<a class="menu-email" href="https://tech-worth-knowing.kit.com/"><strong>Send me the free finds</strong><span>One good find at a time, checked first. No noise, I promise you that.</span></a>
+<a class="menu-email" href="https://tech-worth-knowing.kit.com/"><strong>Send me the free finds</strong><span>One good find at a time, checked first.</span></a>
 </div></nav>
 
 <header class="hero"><div class="meta"><span>Updated December 26, 2026</span><span>6-minute read</span><span>Build Free</span></div>
@@ -351,7 +372,7 @@ var articles=[
 ["ChatGPT can teach you data. So why does DataCamp exist?","Learn Free","datacamp-free-data-skills.html","datacamp data chatgpt learn skills"],
 ["Before WGU, check your transfer credits first","Learn Free","wgu-transfer-credits.html","wgu college transfer credits school"],
 ["Your library card already paid for classes, movies, and books. Check the doors.","Learn Free and Save Money","library-card-doors.html","library card free classes movies books"],
-["You do not need to know how yet. You need to know it has to be you.","Build Free","bolt-hope-article.html","bolt website app build idea free"],
+["You do not need to know how yet. You need to know it has to be you.","Build Free","bolt-new-free-plan-build-before-you-feel-ready.html","bolt website app build idea free"],
 ["Business owners, test your form before your customers do","Build Free","hubspot-free-tools.html","hubspot business form customers tools"],
 ["HubSpot Free Limits and Starter Price, Checked","Build Free","hubspot-free-limits-starter-price.html","hubspot limits price starter free stops"],
 ["HubSpot Free Checklist: check these three things first","Build Free","hubspot-free-checklist.html","hubspot checklist check first"],
