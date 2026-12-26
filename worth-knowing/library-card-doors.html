@@ -69,9 +69,52 @@ r.setProperty("--soft",css(v.soft));r.setProperty("--red",css(v.red));
 r.setProperty("--red-dark",css(v.reddark));}
 set();setInterval(set,60000)})();
 </script>
-</head>
+<style>/* menu button all pages Dec 26 2026: simplified smaller menu, exact Bolt bar */
+body{padding-top:50px}
+.twk-masthead{position:fixed!important;top:0;left:0;right:0;width:100%;height:50px!important;margin:0!important;padding:0 max(18px,calc((100vw - 780px)/2))!important;display:flex!important;align-items:center!important;justify-content:space-between!important;background:var(--bg,#f3ecd7)!important;color:var(--ink,#171208);border-bottom:1px solid color-mix(in srgb,var(--ink,#171208) 8%,transparent)!important;box-shadow:none!important;z-index:1000}
+.twk-masthead>a{font-size:16px!important;letter-spacing:1.5px!important;height:44px!important;padding:0!important;display:inline-flex!important;align-items:center!important;line-height:1!important;color:var(--ink,#171208)!important}
+.twk-masthead>a svg{width:19px!important;height:17px!important;margin:0 1px!important}
+.logo-red,.kmark-red{stroke:#d71920!important}.logo-ink,.kmark-ink{stroke:var(--ink,#171208)!important}
+.menu-btn{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;display:grid!important;place-items:center end!important;align-self:center!important;cursor:pointer;color:var(--ink,#171208)}
+.menu-btn:focus-visible{outline:2px solid #d71920;outline-offset:2px}
+.menu-k{width:32px!important;height:32px!important;display:block!important;overflow:visible!important;transition:transform 180ms ease}
+.menu-btn:active .menu-k{transform:scale(.94)}
+.menu-btn .kmark{display:none}.menu-btn[aria-expanded="true"] .burger{display:none}.menu-btn[aria-expanded="true"] .kmark{display:block}
+.site-menu{--mf:#17100a;--mc:#f7ecd4;--mm:#cdbb98;--ml:rgba(247,236,212,.18);position:fixed!important;top:50px;left:0;right:0;bottom:auto!important;width:100%;max-height:calc(100dvh - 50px);overflow-y:auto;margin:0;padding:0!important;z-index:999;background:var(--mf)!important;color:var(--mc)!important;border:0!important;border-bottom:2px solid #d71920!important;box-shadow:0 18px 36px rgba(23,16,10,.28)!important;display:none}
+.site-menu.open{display:block}
+.menu-inner{width:min(560px,100%);margin:0 auto;padding:0 20px 22px}
+.menu-top{padding:14px 0 10px;border-bottom:1px solid var(--ml)}
+.menu-search input{width:100%;min-height:46px;padding:10px 13px;font:400 16px/1.4 "Public Sans",system-ui,sans-serif;color:#17100a;background:#fbf5e4;border:2px solid transparent;border-radius:0;outline:none;box-sizing:border-box}
+.menu-search input:focus{border-color:#d71920}.menu-search input::placeholder{color:#6b5a41}
+.menu-results{list-style:none;margin:10px 0 0;padding:0}.menu-results[hidden]{display:none}
+.menu-results a{display:block;padding:13px 4px;min-height:44px;color:var(--mc);text-decoration:none;font:600 1rem/1.4 "Public Sans",system-ui,sans-serif;border-bottom:1px solid var(--ml)}
+.menu-results a small{display:block;color:var(--mm);font-weight:400;font-size:.85rem}
+.menu-none{padding:13px 4px;color:var(--mm);font:italic 400 1rem/1.5 Georgia,serif}
+.menu-theme{display:flex;align-items:center;gap:6px;margin-top:8px;flex-wrap:nowrap}
+.menu-theme span{color:var(--mm);font:600 .75rem/1.4 "Public Sans",system-ui,sans-serif;flex:none}
+.menu-theme button{min-height:44px;padding:7px 11px;background:transparent;color:var(--mc);border:1px solid var(--ml);border-radius:999px;font:600 .82rem/1 "Public Sans",system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.menu-theme button[aria-pressed="true"]{background:var(--mc);color:#17100a;border-color:var(--mc);box-shadow:inset 0 -3px 0 #d71920}
+.menu-lanes{list-style:none;margin:6px 0 0;padding:0}.menu-lane{border-bottom:1px solid var(--ml)}
+.menu-lane-row>a{display:flex;align-items:center;gap:12px;min-height:48px;padding:8px 2px;color:var(--mc)!important;font:700 1.18rem/1.08 "Public Sans",system-ui,sans-serif;letter-spacing:-.02em;text-decoration:none}
+.menu-lane.active .menu-lane-row>a{color:#fff!important}
+.menu-lane.active .menu-lane-row>a::before{content:"";flex:none;width:5px;height:1em;background:#d71920}
+.menu-small{display:flex;flex-wrap:wrap;gap:6px 26px;padding:10px 2px 0}
+.menu-small a{min-height:44px;display:inline-flex;align-items:center;color:var(--mc)!important;font:600 .95rem/1.4 "Public Sans",system-ui,sans-serif;text-decoration:none}
+.menu-email{display:block;margin-top:10px;padding:13px 16px;background:#d71920;color:#fff!important;text-decoration:none}
+.menu-email strong{display:block;font:750 1.05rem/1.15 "Public Sans",system-ui,sans-serif}
+.menu-email span{display:block;margin-top:3px;font:400 .88rem/1.5 "Public Sans",system-ui,sans-serif;color:#ffe9e4}
+@media(max-width:560px){body{padding-top:48px}.twk-masthead{height:48px!important}.site-menu{top:48px;max-height:calc(100dvh - 48px)}}
+@media(min-width:760px){.menu-inner{padding:0 24px 24px}.menu-lane-row>a{min-height:50px}}
+@media(prefers-reduced-motion:reduce){.menu-k{transition:none!important}}
+</style></head>
 <body><a class="skip-link" href="#main">Skip to content</a>
-  <div class="reading-progress" aria-hidden="true"></div><div class="page"><div class="twk-masthead" role="banner" aria-label="Tech Worth Knowing" style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #101414;padding:18px 0 14px;margin-bottom:8px;"><a href="./" aria-label="Tech Worth Knowing home" style="display:inline-flex;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:700;letter-spacing:1.5px;line-height:1;color:inherit;text-decoration:none;padding:8px 0">TECH&nbsp;WORTH<svg width="19" height="17" viewBox="0 0 100 110" aria-hidden="true" style="margin:0 1px;flex:none"><g stroke="#d71920" stroke-width="14"><line x1="50" y1="55" x2="8" y2="14"/><line x1="50" y1="55" x2="8" y2="96"/></g><g stroke="#101414" stroke-width="13"><line x1="50" y1="6" x2="50" y2="104"/><line x1="50" y1="55" x2="92" y2="14"/><line x1="50" y1="55" x2="92" y2="96"/></g></svg>NOWING<sup style="font-size:.55em;letter-spacing:0;vertical-align:super">™</sup></a><nav aria-label="Home" style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;line-height:1;white-space:nowrap"><a href="./" aria-label="Tech Worth Knowing home" class="is-current" aria-current="true" style="color:inherit;padding:10px 2px;font-weight:700;text-decoration:underline;text-decoration-color:#d71920;text-decoration-thickness:2px;text-underline-offset:5px">HOME</a></nav></div></div>
+  <div class="reading-progress" aria-hidden="true"></div><div class="page"><div class="twk-masthead" role="banner" aria-label="Tech Worth Knowing" style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #101414;padding:18px 0 14px;margin-bottom:8px;"><a href="./" aria-label="Tech Worth Knowing home" style="display:inline-flex;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:700;letter-spacing:1.5px;line-height:1;color:inherit;text-decoration:none;padding:8px 0">TECH&nbsp;WORTH<svg width="19" height="17" viewBox="0 0 100 110" aria-hidden="true" style="margin:0 1px;flex:none"><g class="logo-red" stroke="#d71920" stroke-width="14"><line x1="50" y1="55" x2="8" y2="14"/><line x1="50" y1="55" x2="8" y2="96"/></g><g class="logo-ink" stroke="currentColor" stroke-width="13"><line x1="50" y1="6" x2="50" y2="104"/><line x1="50" y1="55" x2="92" y2="14"/><line x1="50" y1="55" x2="92" y2="96"/></g></svg>NOWING<sup style="font-size:.55em;letter-spacing:0;vertical-align:super">™</sup></a><button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteMenu"><svg class="menu-k" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><g class="burger" stroke-linecap="butt"><line x1="3" y1="9" x2="29" y2="9" stroke="var(--ink)" stroke-width="2.6"/><line x1="3" y1="16" x2="29" y2="16" stroke="#d71920" stroke-width="2.6"/><line x1="3" y1="23" x2="29" y2="23" stroke="var(--ink)" stroke-width="2.6"/></g><g class="kmark"><g transform="translate(3 1.7) scale(.26)"><g class="kmark-red" stroke="#d71920" stroke-width="14"><line x1="50" y1="55" x2="8" y2="14"/><line x1="50" y1="55" x2="8" y2="96"/></g><g class="kmark-ink" stroke="currentColor" stroke-width="13"><line x1="50" y1="6" x2="50" y2="104"/><line x1="50" y1="55" x2="92" y2="14"/><line x1="50" y1="55" x2="92" y2="96"/></g></g></g></svg></button></div><nav class="site-menu" id="siteMenu" aria-label="Site menu"><div class="menu-inner">
+<div class="menu-top"><div class="menu-search" role="search"><input id="menuSearch" type="search" placeholder="Search the free finds I checked" aria-label="Search the free finds I checked" autocomplete="off"><ul class="menu-results" id="menuResults" hidden></ul></div>
+<div class="menu-theme" role="group" aria-label="Page light"><span>Page light</span><button type="button" data-theme="day" aria-pressed="false">Day</button><button type="button" data-theme="auto" aria-pressed="true">Auto</button><button type="button" data-theme="night" aria-pressed="false">Night</button></div></div>
+<ul class="menu-lanes"><li class="menu-lane"><div class="menu-lane-row"><a href="./">Home</a></div></li><li class="menu-lane"><div class="menu-lane-row"><a href="./#free-courses-and-certificates">Browse Finds</a></div></li><li class="menu-lane active"><div class="menu-lane-row"><a href="./#free-courses-and-certificates" title="Free Online Courses and Certificates">Learn Free</a></div></li><li class="menu-lane"><div class="menu-lane-row"><a href="./#run-your-business" title="Free Business Tools">Build Free</a></div></li><li class="menu-lane"><div class="menu-lane-row"><a href="./#create-without-paying-first" title="Free AI and Creator Tools">Create Free</a></div></li><li class="menu-lane"><div class="menu-lane-row"><a href="./#keep-your-money" title="Ways to Save Money Online">Save Money</a></div></li></ul>
+<div class="menu-small"><a href="./about.html">About</a><a href="./contact.html">Contact</a></div>
+<a class="menu-email" href="https://tech-worth-knowing.kit.com/"><strong>Send me the free finds</strong><span>One good find at a time, checked first.</span></a>
+</div></nav></div>
   <main id="main" tabindex="-1">
     <header class="hero page">
       <div>
@@ -160,5 +203,32 @@ set();setInterval(set,60000)})();
       });
     })();
   </script>
-</body>
+<script>(function(){var b=document.getElementById('menuBtn'),m=document.getElementById('siteMenu');if(!b||!m)return;
+function setOpen(open){m.classList.toggle('open',open);b.setAttribute('aria-expanded',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');document.body.style.overflow=open?'hidden':'';if(open){var s=document.getElementById('menuSearch');if(s&&matchMedia('(min-width:760px)').matches)s.focus()}}
+b.addEventListener('click',function(){setOpen(!m.classList.contains('open'))});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('open')){setOpen(false);b.focus()}});
+m.querySelectorAll('.menu-plus').forEach(function(btn){btn.addEventListener('click',function(){var sub=document.getElementById(btn.getAttribute('aria-controls'));var open=sub.hidden;sub.hidden=!open;btn.setAttribute('aria-expanded',open);btn.textContent=open?'\u2212':'+';btn.setAttribute('aria-label',(open?'Hide ':'Show ')+btn.getAttribute('aria-label').replace(/^(Show|Hide) /,''))})});
+var articles=[
+["Nobody shouted about this free AI training. I checked the fine print.","Learn Free","verizon-free-ai-training.html","verizon ai training learn free course"],
+["HubSpot Academy Free School, Checked","Learn Free","hubspot-academy-free-school.html","hubspot academy school courses learn"],
+["ChatGPT can teach you data. So why does DataCamp exist?","Learn Free","datacamp-free-data-skills.html","datacamp data chatgpt learn skills"],
+["Before WGU, check your transfer credits first","Learn Free","wgu-transfer-credits.html","wgu college transfer credits school"],
+["Your library card already paid for classes, movies, and books. Check the doors.","Learn Free and Save Money","library-card-doors.html","library card free classes movies books"],
+["You do not need to know how yet. You need to know it has to be you.","Build Free","bolt-new-free-plan-build-before-you-feel-ready.html","bolt website app build idea free"],
+["Business owners, test your form before your customers do","Build Free","hubspot-free-tools.html","hubspot business form customers tools"],
+["HubSpot Free Limits and Starter Price, Checked","Build Free","hubspot-free-limits-starter-price.html","hubspot limits price starter free stops"],
+["HubSpot Free Checklist: check these three things first","Build Free","hubspot-free-checklist.html","hubspot checklist check first"],
+["My agents needed voices. Free would not let me publish.","Create Free","elevenlabs-free-plan.html","elevenlabs voices audio publish create"],
+["Cash App Taxes says free. I checked where free stops.","Save Money","cash-app-taxes-free.html","cash app taxes tax free money"],
+["Transit Royale, free if you cannot afford it","Save Money","transit-royale-in-philly.html","transit bus pass ride free money"]];
+var input=document.getElementById('menuSearch'),results=document.getElementById('menuResults');
+if(input&&results){input.addEventListener('input',function(){var q=input.value.trim().toLowerCase();if(!q){results.hidden=true;results.innerHTML='';return}
+var hits=articles.filter(function(a){return (a[0]+' '+a[1]+' '+a[3]).toLowerCase().indexOf(q)>-1});
+results.innerHTML=hits.length?hits.map(function(a){return '<li><a href="'+a[2]+'">'+a[0]+'<small>'+a[1]+'</small></a></li>'}).join(''):'<li class="menu-none">Nothing by that name yet. Try training, voices, taxes, or library card.</li>';
+results.hidden=false})}
+m.querySelectorAll('[data-theme]').forEach(function(btn){btn.addEventListener('click',function(){var v=btn.getAttribute('data-theme');window.__twkTheme=(v==='auto')?null:v;if(window.__twkPaint)window.__twkPaint();m.querySelectorAll('[data-theme]').forEach(function(x){x.setAttribute('aria-pressed',x===btn)})})});
+})();</script><script>(function(){var day={bg:'#f3ecd7',paper:'#fbf5e4',ink:'#171208',muted:'#453723',line:'#d5c6a2',soft:'#eadfc2',card:'#fbf5e4'},night={bg:'#14231e',paper:'#1a2b25',ink:'#eadfc8',muted:'#c4bda6',line:'#3a4f45',soft:'#20332c',card:'#1a2b25'},saved=null;
+function apply(){if(!window.__twkTheme)return;var v=window.__twkTheme==='day'?day:night,r=document.documentElement.style;if(!saved){saved={};for(var k in v)saved[k]=r.getPropertyValue('--'+k)}for(var k in v)r.setProperty('--'+k,v[k]);var tc=document.querySelector('meta[name="theme-color"]');if(tc)tc.setAttribute('content',v.bg)}
+window.__twkPaint=function(){if(!window.__twkTheme){if(saved){var r=document.documentElement.style;for(var k in saved)r.setProperty('--'+k,saved[k]);saved=null}return}apply()};
+setInterval(apply,5000);})();</script></body>
 </html>
