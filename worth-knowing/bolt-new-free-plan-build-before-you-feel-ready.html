@@ -286,6 +286,18 @@ html[data-contrast="light-words"] .compare-cell:first-child span::before{backgro
 .menu-email strong{font-size:1.15rem}
 .menu-email span{font-size:.92rem;margin-top:3px}
 @media(min-width:760px){.menu-lane-row>a{min-height:56px}.menu-inner{padding:0 34px 48px}}
+</style><style>/* menu smaller Dec 26 2026: compact panel under bar, not full-screen */
+.site-menu{bottom:auto!important;max-height:calc(100dvh - 50px);overflow-y:auto;border-bottom:2px solid #d71920!important;box-shadow:0 18px 36px rgba(23,16,10,.28)!important}
+@media(max-width:560px){.site-menu{max-height:calc(100dvh - 48px)}}
+.menu-inner{width:min(560px,100%);padding:0 20px 22px}
+.menu-top{position:static;padding:14px 0 10px}
+.menu-hello p{font-size:1rem}
+.menu-search{margin-top:10px}.menu-search input{min-height:46px;padding:10px 13px}
+.menu-theme{margin-top:8px}.menu-theme button{min-height:40px;padding:7px 11px}
+.menu-lane-row>a{min-height:48px;padding:8px 2px;font-size:1.18rem}
+.menu-small{padding:10px 2px 0}.menu-small a{min-height:40px;font-size:.95rem}
+.menu-email{margin-top:10px;padding:13px 16px}.menu-email strong{font-size:1.05rem}.menu-email span{font-size:.88rem}
+@media(min-width:760px){.menu-inner{padding:0 24px 24px}.menu-lane-row>a{min-height:50px}}
 </style></head><body><div id="scrollProgress" aria-hidden="true"></div><main class="page"><article><div class="twk-masthead" role="banner" aria-label="Tech Worth Knowing" style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #101414;padding:18px 0 14px;margin-bottom:8px;"><a href="./" aria-label="Tech Worth Knowing home" style="display:inline-flex;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:700;letter-spacing:1.5px;line-height:1;color:inherit;text-decoration:none;padding:8px 0">TECH&nbsp;WORTH<svg width="19" height="17" viewBox="0 0 100 110" aria-hidden="true" style="margin:0 1px;flex:none"><g class="logo-red" stroke="#d71920" stroke-width="14"><line x1="50" y1="55" x2="8" y2="14"/><line x1="50" y1="55" x2="8" y2="96"/></g><g class="logo-ink" stroke="currentColor" stroke-width="13"><line x1="50" y1="6" x2="50" y2="104"/><line x1="50" y1="55" x2="92" y2="14"/><line x1="50" y1="55" x2="92" y2="96"/></g></svg>NOWING<sup style="font-size:.55em;letter-spacing:0;vertical-align:super">™</sup></a><button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteMenu"><svg class="menu-k" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><g class="burger" stroke-linecap="butt"><line x1="3" y1="9" x2="29" y2="9" stroke="var(--ink)" stroke-width="2.6"/><line x1="3" y1="16" x2="29" y2="16" stroke="#d71920" stroke-width="2.6"/><line x1="3" y1="23" x2="29" y2="23" stroke="var(--ink)" stroke-width="2.6"/></g><g class="kmark"><g transform="translate(3 1.7) scale(.26)"><g class="kmark-red" stroke="#d71920" stroke-width="14"><line x1="50" y1="55" x2="8" y2="14"/><line x1="50" y1="55" x2="8" y2="96"/></g><g class="kmark-ink" stroke="currentColor" stroke-width="13"><line x1="50" y1="6" x2="50" y2="104"/><line x1="50" y1="55" x2="92" y2="14"/><line x1="50" y1="55" x2="92" y2="96"/></g></g></g></svg></button></div><nav class="site-menu" id="siteMenu" aria-label="Site menu"><div class="menu-inner">
 <div class="menu-top"><div class="menu-hello"><p>Pull up a chair, <em>friend.</em></p></div>
 <div class="menu-search" role="search"><input id="menuSearch" type="search" placeholder="Search the free finds I checked" aria-label="Search the free finds I checked" autocomplete="off"><ul class="menu-results" id="menuResults" hidden></ul></div>
