@@ -350,21 +350,21 @@ window.addEventListener('pageshow',function(){document.querySelectorAll('video')
 (function(){
 var DAY={bg:'#f6ecd7',paper:'#faf2e1',ink:'#161616',muted:'#44403a',line:'#d8c9a8',soft:'#efe3c8'};
 var NIGHT={bg:'#121212',paper:'#1a1a1a',ink:'#f6ecd7',muted:'#a8a29a',line:'#333333',soft:'#1c1c1c'};
-var DAWN={bg:'#e8d9bd',paper:'#f2e6cb',ink:'#161616',muted:'#44403a',line:'#cdbb96',soft:'#efe3c8'};
-var DUSK={bg:'#e3cfae',paper:'#eeddc0',ink:'#161616',muted:'#44403a',line:'#c4ab82',soft:'#e8d9bd'};
-var stops=[[0,NIGHT],[5,NIGHT],[7,DAWN],[9,DAY],[16,DAY],[18,DUSK],[20,NIGHT],[24,NIGHT]];
+var DAWN={bg:'#d9b98a',paper:'#e8d2a8',ink:'#161616',muted:'#2e2a24',line:'#b08d5a',soft:'#dfc294'};
+var DUSK={bg:'#cfa873',paper:'#deb887',ink:'#161616',muted:'#2e2a24',line:'#a97f4f',soft:'#d8b57e'};
+var stops=[[0,NIGHT],[5,NIGHT],[6.5,DAWN],[8,DAY],[15,DAY],[17,DUSK],[19,DUSK],[19.75,NIGHT],[24,NIGHT]];
 function rgb(h){return [1,3,5].map(function(i){return parseInt(h.slice(i,i+2),16)})}
 function mix(a,b,t){var A=rgb(a),B=rgb(b);return 'rgb('+A.map(function(v,i){return Math.round(v+(B[i]-v)*t)}).join(',')+')'}
 function paletteAt(minutes){var h=minutes/60;for(var i=0;i<stops.length-1;i++){var h1=stops[i][0],p1=stops[i][1],h2=stops[i+1][0],p2=stops[i+1][1];if(h>=h1&&h<=h2){var t=h2===h1?0:(h-h1)/(h2-h1),out={};for(var k in p1)out[k]=mix(p1[k],p2[k],t);return out}}return DAY}
 function brightOf(c){var n=c.match(/\d+/g).map(Number);return (.2126*n[0]+.7152*n[1]+.0722*n[2])/255}
 var mode='auto',timer=null;
 function lumOf(c){var n=c.match(/\d+/g).map(Number).map(function(v){v=v/255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)});return .2126*n[0]+.7152*n[1]+.0722*n[2]}
-function applyPalette(p){var r=document.documentElement.style,L=lumOf(p.bg),bright=L>.18;
-if(L>.025&&L<.58){var s=bright?{bg:'rgb(227,207,174)',paper:'rgb(238,221,192)',soft:'rgb(232,217,189)',line:'rgb(196,171,130)'}:{bg:'rgb(18,18,18)',paper:'rgb(26,26,26)',soft:'rgb(28,28,28)',line:'rgb(51,51,51)'};p={bg:s.bg,paper:s.paper,soft:s.soft,line:s.line}}
-var ink=bright?'#161616':'#f6ecd7',muted=bright?'#44403a':'#b8b2a8';
+function applyPalette(p){var r=document.documentElement.style,L=lumOf(p.bg),bright=L>=.30,dusk=bright&&L<.60;
+if(L>.025&&L<.30){p={bg:'rgb(18,18,18)',paper:'rgb(26,26,26)',soft:'rgb(28,28,28)',line:'rgb(51,51,51)'};L=lumOf(p.bg);bright=false;dusk=false}
+var ink=bright?'#161616':'#f6ecd7',muted=dusk?'#2e2a24':(bright?'#44403a':'#b8b2a8');
 r.setProperty('--bg',p.bg);r.setProperty('--paper',p.paper);r.setProperty('--card',p.paper);r.setProperty('--ink',ink);r.setProperty('--muted',muted);r.setProperty('--line',p.line);r.setProperty('--soft',p.soft);
-r.setProperty('--red','#d71920');r.setProperty('--red-dark',bright?'#7f0a10':'#f0937f');r.setProperty('--teal',bright?'#173f37':'#9fc9bd');r.setProperty('--lime',bright?'#e6dfae':'#2e4030');
-r.setProperty('--ink-panel',ink);r.setProperty('--ink-soft',ink);r.setProperty('--ink-lime',ink);r.setProperty('--muted-panel',muted);r.setProperty('--muted-lime',bright?'#44403a':'#d8d2c4');r.setProperty('--red-dark-panel',bright?'#7f0a10':'#f0937f');r.setProperty('--red-dark-lime',bright?'#7f0a10':'#f5b8a6');
+r.setProperty('--red','#d71920');r.setProperty('--red-dark',dusk?'#59060b':(bright?'#7f0a10':'#f0937f'));r.setProperty('--teal',dusk?'#0f2f28':(bright?'#173f37':'#9fc9bd'));r.setProperty('--lime',dusk?'#d9cd94':(bright?'#e6dfae':'#2e4030'));
+r.setProperty('--ink-panel',ink);r.setProperty('--ink-soft',ink);r.setProperty('--ink-lime',ink);r.setProperty('--muted-panel',muted);r.setProperty('--muted-lime',dusk?'#2e2a24':(bright?'#44403a':'#d8d2c4'));r.setProperty('--red-dark-panel',dusk?'#59060b':(bright?'#7f0a10':'#f0937f'));r.setProperty('--red-dark-lime',dusk?'#59060b':(bright?'#7f0a10':'#f5b8a6'));
 document.documentElement.dataset.contrast=bright?'dark-words':'light-words';
 var tc=document.querySelector('meta[name="theme-color"]');if(tc)tc.setAttribute('content',p.paper);return bright}
 var sky=document.getElementById('skySwitch'),words=document.getElementById('skyWords'),out=document.getElementById('themeOut');
