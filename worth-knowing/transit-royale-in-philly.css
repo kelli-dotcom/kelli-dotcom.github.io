@@ -14,7 +14,7 @@
       --lime: #dce8a4;
       --shadow: rgba(17, 31, 29, .10);
     }
-    @media (prefers-color-scheme: dark) {
+    @media (prefers-color-scheme: dark) { /* gated below by page mode */ /* gated below by page mode */
       :root {
         --bg: #101413;
         --paper: #171c1b;
@@ -200,7 +200,7 @@
     .engagement-option[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: var(--paper); }
     .engagement-note { min-height: 28px; color: var(--muted); font-size: .9rem; }
     .engagement .button:disabled { opacity: .5; cursor: not-allowed; transform: none; }
-    @media (prefers-color-scheme: dark) { .engagement-option[aria-pressed="true"] { color: #101414; } }
+    @media (prefers-color-scheme: dark) { /* gated below by page mode */ /* gated below by page mode */ html[data-contrast="light-words"] html[data-contrast="light-words"] .engagement-option[aria-pressed="true"] { color: #101414; } }
     .legal-list { padding-left: 22px; margin: 22px 0; }
     .legal-list li { padding: 6px 0 6px 5px; }
 
@@ -212,9 +212,9 @@
       font: 650 .88rem/1.2 "Public Sans", sans-serif; cursor: pointer;
     }
     .tab[aria-selected="true"] { background: var(--teal); border-color: var(--teal); color: var(--paper); }
-    @media (prefers-color-scheme: dark) {
-      .tab[aria-selected="true"] { color: #101414; }
-      .reality-check { color: #f2f5f1; }
+    @media (prefers-color-scheme: dark) { /* gated below by page mode */ /* gated below by page mode */
+      html[data-contrast="light-words"] html[data-contrast="light-words"] .tab[aria-selected="true"] { color: #101414; }
+      html[data-contrast="light-words"] .reality-check { color: #f6ecd7; }
     }
     .tabpanel { border: 1px solid var(--line); background: var(--paper); padding: 24px; }
     .tabpanel[hidden] { display: none; }
@@ -276,7 +276,7 @@
     .bottom-cta {
       padding: clamp(42px, 8vw, 84px) 0; background: var(--teal); color: var(--paper);
     }
-    @media (prefers-color-scheme: dark) { .bottom-cta { color: #101414; } }
+    @media (prefers-color-scheme: dark) { /* gated below by page mode */ /* gated below by page mode */ html[data-contrast="light-words"] html[data-contrast="light-words"] .bottom-cta { color: #101414; } }
     .bottom-cta .page { display: flex; align-items: center; justify-content: space-between; gap: 28px; }
     .bottom-cta h2 { margin: 0; max-width: 650px; }
     .bottom-cta .button { flex: 0 0 auto; background: var(--paper); color: var(--ink); border-color: var(--paper); }

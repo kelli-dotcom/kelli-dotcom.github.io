@@ -15,7 +15,7 @@
       --lime: #dce8a4;
       --shadow: rgba(17, 31, 29, .10);
     }
-    @media (prefers-color-scheme: dark) {
+    @media (prefers-color-scheme: dark) { /* gated below by page mode */
       :root {
         --bg: #101413;
         --paper: #171c1b;
@@ -206,7 +206,7 @@
       margin: 32px 0; padding: 24px 26px; background: var(--lime); color: var(--ink);
     }
     .note strong { display: inline; }
-    @media (prefers-color-scheme: dark) { .note { color: #f2f5f1; } }
+    @media (prefers-color-scheme: dark) { /* gated below by page mode */ html[data-contrast="light-words"] .note { color: #f6ecd7; } }
 
     .journey-diptych { margin: 34px 0 0; }
     .journey-diptych img {
