@@ -10,7 +10,7 @@
   gtag('config', 'G-6VZJ65RFJ7');
 </script>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#faf2e1">
   
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <title>Free or Low-Cost WGU Transfer Credits | Tech Worth Knowing</title>
@@ -372,7 +372,7 @@ r.setProperty('--bg',p.bg);r.setProperty('--paper',p.paper);r.setProperty('--car
 r.setProperty('--red','#d71920');r.setProperty('--red-dark',bright?'#7f0a10':'#f0937f');r.setProperty('--teal',bright?'#173f37':'#9fc9bd');r.setProperty('--lime',bright?'#e6dfae':'#2e4030');
 r.setProperty('--ink-panel',p.ink);r.setProperty('--ink-soft',p.ink);r.setProperty('--ink-lime',p.ink);r.setProperty('--muted-panel',p.muted);r.setProperty('--muted-lime',p.muted);r.setProperty('--red-dark-panel',bright?'#7f0a10':'#f0937f');r.setProperty('--red-dark-lime',bright?'#7f0a10':'#f0937f');
 document.documentElement.dataset.contrast=bright?'dark-words':'light-words';
-var tc=document.querySelector('meta[name="theme-color"]');if(tc)tc.setAttribute('content',p.bg);return bright}
+var tc=document.querySelector('meta[name="theme-color"]');if(tc)tc.setAttribute('content',p.paper);return bright}
 var sky=document.getElementById('skySwitch'),words=document.getElementById('skyWords'),out=document.getElementById('themeOut');
 var pos={day:0,auto:1,night:2};
 function autoWords(d,p){var b=brightOf(p.bg),h=d.getHours()+d.getMinutes()/60;
@@ -421,5 +421,25 @@ var hits=articles.filter(function(a){return (a[0]+' '+a[1]+' '+a[3]).toLowerCase
 results.innerHTML=hits.length?hits.map(function(a){return '<li><a role="option" href="'+a[2]+'">'+a[0]+'</a></li>'}).join(''):'<li class="m2-none">I have not checked that one yet. Try a plainer word.</li>';
 results.className='m2-results show'})}
 })();
-</script></body>
+</script><style>/* Solid top + no-scroll phone menu Dec 29 2026: bar opaque, browser tint follows bar, menu fits visible phone area */
+html,body{background-color:var(--bg,#f6ecd7)}
+.twk-masthead{background-color:var(--paper,#faf2e1)!important;background-image:none!important;opacity:1!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+@media(max-width:560px){
+.m2-inner{padding:4px 22px 2px!important}
+.m2-search{height:38px!important;margin:0!important}
+.m2-search input{min-height:38px!important}
+.m2-results{top:42px}
+.m2-lanes{margin-top:8px!important}
+.m2-lane{min-height:40px!important}
+.m2-theme{margin-top:8px!important}
+.m2-theme-label{margin-bottom:2px!important}
+.m2-sky{height:44px!important}
+.m2-orb{width:33px!important;height:33px!important;top:5.5px!important}
+.m2-sky[data-pos="1"] .m2-orb{transform:translateX(calc((100cqw - 45px)/2))}
+.m2-sky[data-pos="2"] .m2-orb{transform:translateX(calc(100cqw - 45px))}
+.m2-words button{min-height:36px!important;padding:0!important}
+.m2-door{margin-top:6px!important;min-height:40px!important}
+.m2-small{min-height:36px!important}
+}
+</style></body>
 </html>
