@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#faf2e1"><meta name="color-scheme" content="light dark">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>HubSpot Free Checklist: Check These Three Things First | Tech Worth Knowing</title>
+<link rel="canonical" href="https://kelli-dotcom.github.io/worth-knowing/hubspot-free-checklist.html">
+<meta name="description" content="HubSpot free checklist: count your people, count your customer names, and decide about the branding before you start. Checked December 24, 2026."><meta property="og:type" content="article"><meta property="og:title" content="HubSpot Free Checklist: Check These Three Things First"><meta property="og:description" content="Count your people, count your customer names, and decide about the branding before you start."><meta property="og:url" content="https://kelli-dotcom.github.io/worth-knowing/hubspot-free-checklist.html"><meta property="og:image" content="https://kelli-dotcom.github.io/worth-knowing/assets/hubspot-payoff-loft-20261224.webp"><meta property="og:image:alt" content="Business owner and customer shaking hands and laughing in a red-brick loft office"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="HubSpot Free Checklist: Check These Three Things First"><meta name="twitter:description" content="Count your people, count your customer names, and decide about the branding before you start."><meta name="twitter:image" content="https://kelli-dotcom.github.io/worth-knowing/assets/hubspot-payoff-loft-20261224.webp"><meta name="twitter:image:alt" content="Business owner and customer shaking hands and laughing in a red-brick loft office">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "HubSpot Free Checklist: Check These Three Things First", "description": "Count your people, count your customer names, and decide about the branding before you start.", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "author": {"@type": "Person", "name": "Kelli Reeves-Jennings"}, "mainEntityOfPage": "https://kelli-dotcom.github.io/worth-knowing/hubspot-free-checklist.html"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="hubspot-free-tools.css"><link rel="stylesheet" href="hubspot-article-form.css">
+<style>.skip-link{position:absolute;left:-9999px;top:0;background:#101414;color:#fff;padding:10px 16px;z-index:99}.skip-link:focus{left:12px;top:12px}</style>
+<style>/* menu button all pages Dec 26 2026: simplified smaller menu, exact Bolt bar */
+body{padding-top:50px}
+.twk-masthead{position:fixed!important;top:0;left:0;right:0;width:100%;height:50px!important;margin:0!important;padding:0 max(18px,calc((100vw - 780px)/2))!important;display:flex!important;align-items:center!important;justify-content:space-between!important;background:var(--bg,#f3ecd7)!important;color:var(--ink,#161616);border-bottom:1px solid color-mix(in srgb,var(--ink,#161616) 8%,transparent)!important;box-shadow:none!important;z-index:1000}
+.twk-masthead>a{font-size:16px!important;letter-spacing:1.5px!important;height:44px!important;padding:0!important;display:inline-flex!important;align-items:center!important;line-height:1!important;color:var(--ink,#161616)!important}
+.twk-masthead>a svg{width:19px!important;height:17px!important;margin:0 1px!important}
+.logo-red,.kmark-red{stroke:#d71920!important}.logo-ink,.kmark-ink{stroke:var(--ink,#161616)!important}
+.menu-btn{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;display:grid!important;place-items:center end!important;align-self:center!important;cursor:pointer;color:var(--ink,#161616)}
+.menu-btn:focus-visible{outline:2px solid #d71920;outline-offset:2px}
+.menu-k{width:32px!important;height:32px!important;display:block!important;overflow:visible!important;transition:transform 180ms ease}
+.menu-btn:active .menu-k{transform:scale(.94)}
+.menu-btn .kmark{display:none}.menu-btn[aria-expanded="true"] .burger{display:none}.menu-btn[aria-expanded="true"] .kmark{display:block}
+.site-menu{--mf:#17100a;--mc:#f7ecd4;--mm:#cdbb98;--ml:rgba(247,236,212,.18);position:fixed!important;top:50px;left:0;right:0;bottom:auto!important;width:100%;max-height:calc(100dvh - 50px);overflow-y:auto;margin:0;padding:0!important;z-index:999;background:var(--mf)!important;color:var(--mc)!important;border:0!important;border-bottom:2px solid #d71920!important;box-shadow:0 18px 36px rgba(23,16,10,.28)!important;display:none}
+.site-menu.open{display:block}
+.menu-inner{width:min(560px,100%);margin:0 auto;padding:0 20px 22px}
+.menu-top{padding:14px 0 10px;border-bottom:1px solid var(--ml)}
+.menu-search input{width:100%;min-height:46px;padding:10px 13px;font:400 16px/1.4 "Public Sans",system-ui,sans-serif;color:#17100a;background:#fbf5e4;border:2px solid transparent;border-radius:0;outline:none;box-sizing:border-box}
+.menu-search input:focus{border-color:#d71920}.menu-search input::placeholder{color:#6b5a41}
+.menu-results{list-style:none;margin:10px 0 0;padding:0}.menu-results[hidden]{display:none}
+.menu-results a{display:block;padding:13px 4px;min-height:44px;color:var(--mc);text-decoration:none;font:600 1rem/1.4 "Public Sans",system-ui,sans-serif;border-bottom:1px solid var(--ml)}
+.menu-results a small{display:block;color:var(--mm);font-weight:400;font-size:.85rem}
+.menu-none{padding:13px 4px;color:var(--mm);font:italic 400 1rem/1.5 Georgia,serif}
+.menu-theme{display:flex;align-items:center;gap:6px;margin-top:8px;flex-wrap:nowrap}
+.menu-theme span{color:var(--mm);font:600 .75rem/1.4 "Public Sans",system-ui,sans-serif;flex:none}
+.menu-theme button{min-height:44px;padding:7px 11px;background:transparent;color:var(--mc);border:1px solid var(--ml);border-radius:999px;font:600 .82rem/1 "Public Sans",system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.menu-theme button[aria-pressed="true"]{background:var(--mc);color:#17100a;border-color:var(--mc);box-shadow:inset 0 -3px 0 #d71920}
+.menu-lanes{list-style:none;margin:6px 0 0;padding:0}.menu-lane{border-bottom:1px solid var(--ml)}
+.menu-lane-row>a{display:flex;align-items:center;gap:12px;min-height:48px;padding:8px 2px;color:var(--mc)!important;font:700 1.18rem/1.08 "Public Sans",system-ui,sans-serif;letter-spacing:-.02em;text-decoration:none}
+.menu-lane.active .menu-lane-row>a{color:#fff!important}
+.menu-lane.active .menu-lane-row>a::before{content:"";flex:none;width:5px;height:1em;background:#d71920}
+.menu-small{display:flex;flex-wrap:wrap;gap:6px 26px;padding:10px 2px 0}
+.menu-small a{min-height:44px;display:inline-flex;align-items:center;color:var(--mc)!important;font:600 .95rem/1.4 "Public Sans",system-ui,sans-serif;text-decoration:none}
+.menu-email{display:block;margin-top:10px;padding:13px 16px;background:#d71920;color:#fff!important;text-decoration:none}
+.menu-email strong{display:block;font:750 1.05rem/1.15 "Public Sans",system-ui,sans-serif}
+.menu-email span{display:block;margin-top:3px;font:400 .88rem/1.5 "Public Sans",system-ui,sans-serif;color:#ffe9e4}
+@media(max-width:560px){body{padding-top:48px}.twk-masthead{height:48px!important}.site-menu{top:48px;max-height:calc(100dvh - 48px)}}
+@media(min-width:760px){.menu-inner{padding:0 24px 24px}.menu-lane-row>a{min-height:50px}}
+@media(prefers-reduced-motion:reduce){.menu-k{transition:none!important}}
+</style><style>/* Solid menu bar Dec 28 2026: distinct opaque paper, logo unchanged, Pennypack shadow */ .twk-masthead{background-color:var(--paper,#fbf5e4)!important;background-image:none!important;opacity:1!important;isolation:isolate;z-index:1500!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-bottom:0!important;box-shadow:0 4px 12px rgba(0,0,0,.14)!important;transition:none!important}</style><style>/* approved menu Dec 29 2026: decluttered lanes, exact watermark, ink bar, smaller Day Auto Night toggle */
+:root{--m2-red:#d71920;--m2-panel-ink:#f7eed8;--m2-panel-muted:#a8a29a;--m2-hair:rgba(247,238,216,.14);--m2-ease:cubic-bezier(.22,1,.36,1)}
+.twk-masthead{position:fixed!important;top:0;left:0;right:0;width:100%;height:50px!important;margin:0!important;padding:0 max(18px,calc((100vw - 780px)/2))!important;z-index:1500!important;display:flex!important;align-items:center!important;justify-content:space-between!important;background:var(--paper,#faf2e1)!important;background-image:none!important;opacity:1!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-bottom:0!important;box-shadow:0 4px 12px rgba(0,0,0,.14)!important;color:var(--ink)}
+@media(max-width:560px){.twk-masthead{height:48px!important;padding:0 22px!important}}
+.twk-masthead>a{color:var(--ink)!important}
+.menu-btn{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;color:var(--ink)!important;cursor:pointer;display:grid!important;place-items:center!important}
+.menu-btn:focus-visible{outline:2px solid #d71920;outline-offset:2px}
+.m2-mark{width:28px;height:28px;overflow:visible}
+.m2-mark line{stroke-linecap:butt}
+.m2-burger line{stroke-width:3}
+.m2-burger .l1,.m2-burger .l3{stroke:var(--ink)}
+.m2-burger .l2{stroke:#d71920}
+.m2-openk{opacity:0;transform:scale(.7);transform-origin:center;transition:opacity .35s var(--m2-ease),transform .45s var(--m2-ease)}
+.m2-burger{opacity:1;transition:opacity .25s var(--m2-ease)}
+body.m2-open .m2-openk{opacity:1;transform:scale(1)}
+body.m2-open .m2-burger{opacity:0}
+body.m2-open{overflow:hidden}
+.site-menu.m2-panel{--mf:#161616;position:fixed!important;top:50px;left:0;right:0;bottom:auto;width:100%;margin:0;padding:0!important;z-index:1499;background:linear-gradient(168deg,#1c1c1c 0%,#161616 46%,#121212 100%)!important;color:var(--m2-panel-ink)!important;border:0!important;box-shadow:0 34px 60px rgba(0,0,0,.5),0 6px 18px rgba(0,0,0,.35)!important;overflow:hidden;max-height:calc(100dvh - 50px);overflow-y:auto;overscroll-behavior:contain;opacity:0;visibility:hidden;pointer-events:none;clip-path:inset(0 0 100% 0);transition:opacity .3s ease,clip-path .55s var(--m2-ease),visibility 0s .55s}
+@media(max-width:560px){.site-menu.m2-panel{top:48px;max-height:calc(100dvh - 48px)}}
+.site-menu.m2-panel.open{opacity:1;visibility:visible;pointer-events:auto;clip-path:inset(0 0 0 0);transition:opacity .3s ease,clip-path .55s var(--m2-ease)}
+body[data-mode="day"] .site-menu.m2-panel{background:linear-gradient(168deg,#202020 0%,#181818 52%,#121212 100%)!important}
+body[data-mode="auto"] .site-menu.m2-panel{background:linear-gradient(168deg,#1e1e1e 0%,#171717 52%,#111111 100%)!important}
+body[data-mode="night"] .site-menu.m2-panel{background:linear-gradient(168deg,#1a1a1a 0%,#141414 52%,#0f0f0f 100%)!important}
+.m2-watermark{position:absolute;right:-150px;top:150px;width:300px;height:330px;pointer-events:none}
+.m2-watermark .ghost{stroke:#f7eed8}
+.m2-watermark .ghost-red{stroke:#d71920}
+.m2-inner{position:relative;padding:6px max(22px,calc((100vw - 780px)/2)) 2px}
+@media(max-width:560px){.m2-inner{padding:6px 22px 2px}}
+.m2-search-wrap{position:relative}
+.m2-search{display:flex;align-items:center;gap:10px;border:0;border-radius:999px;background:#262626;padding:0 16px;height:42px;margin:1px 0;transition:background .3s var(--m2-ease),box-shadow .3s var(--m2-ease)}
+.m2-search:focus-within{background:#2e2e2e;box-shadow:0 0 0 2px rgba(215,25,32,.55)}
+.m2-search input{flex:1;min-width:0;background:none;border:0;color:var(--m2-panel-ink);font:400 16px "Public Sans",system-ui,sans-serif;min-height:42px}
+.m2-search input::placeholder{color:var(--m2-panel-muted)}
+.m2-search input:focus{outline:none}
+.m2-results{position:absolute;left:0;right:0;top:46px;z-index:5;background:#1a1a1a;border:1px solid rgba(247,238,216,.25);max-height:220px;overflow:auto;display:none;list-style:none;margin:0;padding:0}
+.m2-results.show{display:block}
+.m2-results a{display:flex;align-items:center;min-height:44px;padding:8px 12px;color:var(--m2-panel-ink);text-decoration:none;font-size:14px;border-bottom:1px solid var(--m2-hair)}
+.m2-results a:hover,.m2-results a:focus-visible{background:rgba(247,238,216,.08)}
+.m2-results .m2-none{padding:12px;color:var(--m2-panel-muted);font-size:14px}
+.m2-lanes{list-style:none;margin:10px 0 0;padding:0;border-top:1px solid var(--m2-hair)}
+.m2-lanes li{margin:0;padding:0}
+.m2-lane{display:flex;align-items:center;min-height:44px;padding:0;border-bottom:1px solid var(--m2-hair);color:var(--m2-panel-ink)!important;text-decoration:none;position:relative;font-family:"Public Sans",system-ui,sans-serif}
+.m2-lane .name{position:relative;padding-left:16px;font-family:"Public Sans",system-ui,sans-serif!important;font-size:18px;font-weight:800;letter-spacing:-.015em;line-height:1.1}
+.m2-lane.active .name::before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);width:7px;height:7px;background:#d71920}
+.m2-lane::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:0;background:#d71920;transition:width .4s var(--m2-ease)}
+.m2-lane:hover::after,.m2-lane:focus-visible::after{width:100%}
+.m2-theme{margin-top:10px}
+.m2-theme-label{text-align:center;color:var(--m2-panel-muted);margin:0 0 4px;font-size:12.5px;line-height:1.25;font-family:"Public Sans",system-ui,sans-serif}
+.m2-sky{position:relative;width:min(252px,100%);height:48px;margin:0 auto;border-radius:999px;overflow:hidden;cursor:pointer;background:#111111;container-type:inline-size;box-shadow:inset 0 3px 14px rgba(0,0,0,.65),inset 0 -2px 3px rgba(255,248,230,.14),inset 2px 0 6px rgba(0,0,0,.35),0 14px 28px rgba(0,0,0,.45),0 1px 0 rgba(247,238,216,.12)}
+.m2-sky .sky{position:absolute;inset:0;opacity:0;transition:opacity .7s var(--m2-ease)}
+.m2-sky .sky-day{background:linear-gradient(180deg,#6fb7e8 0%,#a8d8f2 45%,#f7e3ae 100%)}
+.m2-sky .sky-dusk{background:linear-gradient(180deg,#3d3a6e 0%,#8a5a8e 42%,#f2a65a 78%,#f7c873 100%)}
+.m2-sky .sky-night{background:linear-gradient(180deg,#070d24 0%,#101c42 55%,#1d2a52 100%)}
+.m2-sky[data-pos="0"] .sky-day,.m2-sky[data-pos="1"] .sky-dusk,.m2-sky[data-pos="2"] .sky-night{opacity:1}
+.m2-cloud{position:absolute;background:rgba(255,255,255,.92);border-radius:999px;box-shadow:9px 2px 0 -2px rgba(255,255,255,.85),-8px 3px 0 -3px rgba(255,255,255,.8);transition:transform .9s var(--m2-ease),opacity .7s}
+.m2-cloud.c1{width:34px;height:11px;left:64px;top:9px}.m2-cloud.c2{width:26px;height:9px;left:138px;top:27px;opacity:.85}.m2-cloud.c3{width:22px;height:8px;left:106px;top:5px;opacity:.7}.m2-cloud.c4{width:30px;height:10px;left:180px;top:11px;opacity:.9}.m2-cloud.c5{width:20px;height:7px;left:208px;top:31px;opacity:.65}
+.m2-sky[data-pos="1"] .m2-cloud{transform:translateX(-18px);opacity:.45}
+.m2-sky[data-pos="2"] .m2-cloud{transform:translateX(-48px);opacity:0}
+.m2-stars{position:absolute;inset:0;opacity:0;transition:opacity .8s var(--m2-ease)}
+.m2-sky[data-pos="1"] .m2-stars{opacity:.55}.m2-sky[data-pos="2"] .m2-stars{opacity:1}
+.m2-stars i{position:absolute;width:8px;height:8px;background:#fff8e6;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+.m2-stars i:nth-child(3n){width:5px;height:5px}.m2-stars i:nth-child(4n){width:10px;height:10px}
+.m2-orb{position:absolute;top:5.5px;left:6px;width:37px;height:37px;border-radius:50%;z-index:3;transition:transform .75s var(--m2-ease);box-shadow:6px 7px 16px rgba(0,0,0,.5),-3px -3px 9px rgba(255,248,230,.10),inset 0 -6px 12px rgba(0,0,0,.20),inset 0 4px 8px rgba(255,255,255,.55)}
+.m2-sky[data-pos="1"] .m2-orb{transform:translateX(calc((100cqw - 49px)/2))}
+.m2-sky[data-pos="2"] .m2-orb{transform:translateX(calc(100cqw - 49px))}
+.m2-orb .face{position:absolute;inset:0;border-radius:50%;transition:opacity .6s var(--m2-ease);opacity:0}
+.m2-orb .sun{background:radial-gradient(circle at 36% 32%,#fff3b0 0%,#ffd23e 45%,#f59e0b 100%)}
+.m2-orb .duskface{background:radial-gradient(circle at 34% 32%,#fff3b0 0%,#ffd23e 42%,#f59e0b 62%,#7a5a9e 100%)}
+.m2-orb .duskface::after{content:"";position:absolute;inset:5px;border-radius:50%;box-shadow:inset -8px 2px 0 0 rgba(255,246,221,.92);transform:rotate(-16deg)}
+.m2-orb .moon::before{content:"";position:absolute;inset:2px;border-radius:50%;box-shadow:inset -13px 3px 0 0 #fff6dd;transform:rotate(-16deg);filter:drop-shadow(0 0 8px rgba(255,246,221,.55))}
+.m2-sky[data-pos="0"] .m2-orb .sun,.m2-sky[data-pos="1"] .m2-orb .duskface,.m2-sky[data-pos="2"] .m2-orb .moon{opacity:1}
+.m2-sky .tap{position:absolute;top:0;bottom:0;width:33.34%;z-index:4;border:0;background:none;cursor:pointer;padding:0;min-height:44px}
+.m2-sky .tap:nth-of-type(1){left:0}.m2-sky .tap:nth-of-type(2){left:33.33%}.m2-sky .tap:nth-of-type(3){right:0}
+.m2-words{display:grid;grid-template-columns:1fr 1fr 1fr;width:min(252px,100%);margin:0 auto}
+.m2-words button{border:0;background:none;cursor:pointer;min-height:44px;padding:2px 0 0;font:800 12.5px "Public Sans",system-ui,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--m2-panel-muted);display:flex;flex-direction:column;align-items:center;gap:2px;transition:color .35s var(--m2-ease)}
+.m2-words button::before{content:"";width:7px;height:7px;background:transparent}
+.m2-words button[aria-pressed="true"]{color:var(--m2-panel-ink)}
+.m2-words button[aria-pressed="true"]::before{background:#d71920}
+.m2-door{margin:8px auto 0;display:flex;width:fit-content;min-width:232px;max-width:252px;justify-content:center;align-items:center;gap:10px;min-height:44px;background:#1a1a1a;border:1px solid rgba(215,25,32,.85);color:#f7eed8!important;text-decoration:none;padding:0 18px;font-family:"Public Sans",system-ui,sans-serif;transition:background .35s var(--m2-ease),color .35s var(--m2-ease)}
+.m2-door:hover,.m2-door:focus-visible{background:#d71920;color:#fff!important}
+.m2-door:hover .go,.m2-door:focus-visible .go{color:#fff}
+.m2-door b{font-size:15px;font-weight:700;letter-spacing:.01em;display:block}
+.m2-door .go{margin-left:0;font-size:18px;font-weight:700;color:#d71920;transition:color .35s var(--m2-ease)}
+.m2-small{display:flex;align-items:center;gap:20px;min-height:44px;margin:0;font:500 11px "IBM Plex Mono",monospace;letter-spacing:.16em;text-transform:uppercase}
+.m2-small a{color:var(--m2-panel-muted)!important;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.m2-small a:hover{color:var(--m2-panel-ink)!important}
+.m2-scrim{position:fixed;inset:50px 0 0;background:rgba(0,0,0,.38);opacity:0;pointer-events:none;transition:opacity .45s var(--m2-ease);z-index:1498}
+@media(max-width:560px){.m2-scrim{inset:48px 0 0}}
+body.m2-open .m2-scrim{opacity:1;pointer-events:auto}
+.m2-cloud{animation:m2CloudDrift 9s ease-in-out infinite alternate}
+.m2-cloud.c2{animation-duration:12s;animation-delay:-4s}.m2-cloud.c3{animation-duration:10.5s;animation-delay:-2s}.m2-cloud.c4{animation-duration:13s;animation-delay:-6s}.m2-cloud.c5{animation-duration:8s;animation-delay:-1s}
+@keyframes m2CloudDrift{from{translate:-6px 0}to{translate:14px 0}}
+.m2-stars i{animation:m2StarTwinkle 2.8s ease-in-out infinite alternate}
+.m2-stars i:nth-child(3n){animation-delay:-.9s;animation-duration:3.4s}
+.m2-stars i:nth-child(4n){animation-delay:-1.7s;animation-duration:2.3s}
+@keyframes m2StarTwinkle{from{opacity:.35;scale:.82}to{opacity:1;scale:1.08}}
+@media(prefers-reduced-motion:reduce){.m2-cloud,.m2-stars i{animation:none!important}.site-menu.m2-panel,.m2-openk,.m2-burger,.m2-sky .sky,.m2-cloud,.m2-stars,.m2-orb,.m2-orb .face,.m2-lane::after,.m2-scrim{transition:none!important}}
+</style><style data-share-row>.twk-share{border-top:3px solid #d71920;margin:34px 0 0;padding-top:18px}.twk-share .cap{font-size:19px;font-weight:700;margin:0 0 4px}.twk-share .sub{margin:0 0 10px;opacity:.78;font-size:15px}.twk-share .row{display:flex;gap:4px;align-items:center;padding:2px 0 6px}.twk-share .ibtn{flex:0 0 44px;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0;margin:0;background:transparent;border:0;color:inherit;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:color .15s ease,transform .15s ease}.twk-share .ibtn svg{width:22px;height:22px;fill:currentColor;display:block}.twk-share .ibtn .dot{fill:#f6ecd7}.twk-share .ibtn.keepink:hover,.twk-share .ibtn.keepink:focus-visible{color:inherit}.twk-share .ibtn:hover,.twk-share .ibtn:focus-visible{color:#d71920;transform:translateY(-1px);outline:2px solid #d71920;outline-offset:-2px}.twk-share .copyMsg{font-weight:700;color:#d71920;min-height:20px;font-size:15px;margin:0}@media(prefers-reduced-motion:reduce){.twk-share .ibtn{transition:none}.twk-share .ibtn:hover{transform:none}}</style></head><body><a class="skip-link" href="#main">Skip to content</a>
+<div class="page"><div class="twk-masthead" role="banner" aria-label="Tech Worth Knowing" style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #101414;padding:18px 0 14px;margin-bottom:8px;"><a href="./" aria-label="Tech Worth Knowing home" style="display:inline-flex;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:700;letter-spacing:1.5px;line-height:1;color:inherit;text-decoration:none;padding:8px 0">TECH&nbsp;WORTH<svg width="19" height="17" viewBox="0 0 100 110" aria-hidden="true" style="margin:0 1px;flex:none"><g class="logo-red" stroke="#d71920" stroke-width="14"><line x1="50" y1="55" x2="8" y2="14"/><line x1="50" y1="55" x2="8" y2="96"/></g><g class="logo-ink" stroke="currentColor" stroke-width="13"><line x1="50" y1="6" x2="50" y2="104"/><line x1="50" y1="55" x2="92" y2="14"/><line x1="50" y1="55" x2="92" y2="96"/></g></svg>NOWING<sup style="font-size:.55em;letter-spacing:0;vertical-align:super">™</sup></a><button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteMenu"><svg class="m2-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><g class="m2-burger"><line class="l1" x1="3" y1="9" x2="29" y2="9"/><line class="l2" x1="3" y1="16" x2="29" y2="16"/><line class="l3" x1="3" y1="23" x2="29" y2="23"/></g><g class="m2-openk"><g stroke="#d71920" stroke-width="4"><line x1="16" y1="16" x2="4" y2="5"/><line x1="16" y1="16" x2="4" y2="27"/></g><g stroke="currentColor" stroke-width="3.7"><line x1="16" y1="3" x2="16" y2="29"/><line x1="16" y1="16" x2="28" y2="5"/><line x1="16" y1="16" x2="28" y2="27"/></g></g></svg></button></div><nav class="site-menu m2-panel" id="siteMenu" aria-label="Site menu">
+<svg class="m2-watermark" viewBox="0 0 100 110" aria-hidden="true"><defs><mask id="wmInkCut" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="110"><rect x="0" y="0" width="100" height="110" fill="#fff"/><g stroke="#000" stroke-width="13"><line x1="50" y1="6" x2="50" y2="104"/><line x1="50" y1="55" x2="92" y2="14"/><line x1="50" y1="55" x2="92" y2="96"/></g></mask></defs><g class="ghost-red" stroke-width="14" opacity=".10" mask="url(#wmInkCut)"><line x1="50" y1="55" x2="8" y2="14"/><line x1="50" y1="55" x2="8" y2="96"/></g><g class="ghost" stroke-width="13" opacity=".05"><line x1="50" y1="6" x2="50" y2="104"/><line x1="50" y1="55" x2="92" y2="14"/><line x1="50" y1="55" x2="92" y2="96"/></g></svg>
+<div class="m2-inner">
+<div class="m2-search-wrap">
+<label class="m2-search">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f7eed8" stroke-width="2.2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><line x1="15.5" y1="15.5" x2="21" y2="21"/></svg>
+<input id="menuSearch" type="search" aria-label="Search the free finds I checked" autocomplete="off">
+</label>
+<ul class="m2-results" id="menuResults" role="listbox" aria-label="Finds that match your words"></ul>
+</div>
+<ul class="m2-lanes">
+<li><a class="m2-lane" href="./"><span class="name">Home</span></a></li>
+<li><a class="m2-lane" href="./#free-courses-and-certificates"><span class="name">Browse Finds</span></a></li>
+<li><a class="m2-lane" href="./#free-courses-and-certificates" title="Free Online Courses and Certificates"><span class="name">Learn Free</span></a></li>
+<li><a class="m2-lane active" href="./#run-your-business" title="Free Business Tools" aria-current="page"><span class="name">Build Free</span></a></li>
+<li><a class="m2-lane" href="./#create-without-paying-first" title="Free AI and Creator Tools"><span class="name">Create Free</span></a></li>
+<li><a class="m2-lane" href="./#keep-your-money" title="Ways to Save Money Online"><span class="name">Save Money</span></a></li>
+</ul>
+<div class="m2-theme">
+<p class="m2-theme-label"><output id="themeOut">Auto follows the day, minute by minute.</output></p>
+<div class="m2-sky" id="skySwitch" data-pos="1" role="group" aria-label="Page light: Day, Auto, or Night">
+<span class="sky sky-day" aria-hidden="true"></span><span class="sky sky-dusk" aria-hidden="true"></span><span class="sky sky-night" aria-hidden="true"></span>
+<span class="m2-stars" aria-hidden="true"><i style="left:8%;top:22%"></i><i style="left:18%;top:58%"></i><i style="left:27%;top:14%"></i><i style="left:38%;top:42%"></i><i style="left:50%;top:18%"></i><i style="left:60%;top:60%"></i><i style="left:70%;top:20%"></i><i style="left:80%;top:44%"></i><i style="left:90%;top:24%"></i><i style="left:14%;top:78%"></i><i style="left:46%;top:80%"></i><i style="left:84%;top:76%"></i></span>
+<span class="m2-cloud c1" aria-hidden="true"></span><span class="m2-cloud c2" aria-hidden="true"></span><span class="m2-cloud c3" aria-hidden="true"></span><span class="m2-cloud c4" aria-hidden="true"></span><span class="m2-cloud c5" aria-hidden="true"></span>
+<span class="m2-orb" aria-hidden="true"><span class="face sun"></span><span class="face duskface"></span><span class="face moon"></span></span>
+<button class="tap" type="button" data-theme="day" aria-label="Day"></button>
+<button class="tap" type="button" data-theme="auto" aria-label="Auto, follows the day"></button>
+<button class="tap" type="button" data-theme="night" aria-label="Night"></button>
+</div>
+<div class="m2-words" id="skyWords" role="group" aria-label="Choose how bright the page is">
+<button type="button" data-theme="day" aria-pressed="false">Day</button>
+<button type="button" data-theme="auto" aria-pressed="true">Auto</button>
+<button type="button" data-theme="night" aria-pressed="false">Night</button>
+</div>
+</div>
+<a class="m2-door" href="https://tech-worth-knowing.kit.com/"><b>Send me the free finds</b><span class="go" aria-hidden="true">→</span></a>
+<p class="m2-small"><a href="./about.html">About</a><a href="./contact.html">Contact</a></p>
+</div>
+</nav>
+<div class="m2-scrim" id="menuScrim"></div></div>
+<main id="main" tabindex="-1"><header class="hero page"><div><div class="meta"><span>December 24, 2026</span><span>3-minute read</span></div>
+<h1>HubSpot Free Checklist: Check These Three Things First</h1><p class="dek">Count your people, count your customer names, and decide about the branding before you start.</p></div><figure class="signal"><img src="assets/hubspot-payoff-loft-20261224.webp" alt="Asian woman business owner shaking hands and laughing with a white man customer in her red-brick loft office" width="960" height="720" loading="eager" decoding="async"></figure></header>
+<div class="page article-grid"><aside class="toc" aria-label="Article contents"><p>On this page</p><a href="#plain-answer">The plain answer</a><a href="#questions">Checklist by email</a><a href="hubspot-free-tools.html">Main HubSpot article</a></aside>
+<article><div class="byline"><strong>By Kelli Reeves-Jennings, Founder, CRTA Tech Solutions</strong></div>
+<p class="affiliate-disclosure">Quick note: the links here are regular links, and I'm not earning anything from them right now. If that changes, I'll change this note too.</p>
+<p>Before you carry customer names into any free tool, test the door yourself. I learned that from a contact form that smiled, said thank you, and saved me nothing. This checklist sits beside <a href="hubspot-free-tools.html">Business Owners, Test Your Form Before Your Customers Do</a> so you can check these three things before you start.</p>
+<section><h2 id="plain-answer">The three checks</h2>
+<p>First, count the people who need to get in. HubSpot free holds up to 2 users. If three people need in every day, look at the paid price first.</p>
+<p>Second, count the customer names you'd move. Free holds up to 1,000 contacts, and companies, deals, and other records share another 1,000-record limit. Don't dump every name you've ever met in on day one.</p>
+<p>Third, decide about branding. Free chat, email, and the meeting link show the HubSpot name. If that little name tag bothers you enough to pay, know it before setup, not after.</p>
+<p>That little pause is on purpose. Checking three things now costs a minute. Starting first and finding the limit later costs real money and real names. I would rather slow down at the cheap step than pay at the expensive one.</p></section>
+<section><h2>Test the form like a stranger</h2>
+<p>First, put your test name in. Second, send the contact form with a message you will recognize. Third, open the customer record and look with your own eyes: name, message, and date together where you can find them. Fourth, decide from what landed, not from what the sales page promised while smiling.</p>
+<p>If the thank-you page shows and no message lands, stop. Nobody real should learn that lesson for you. Fix the form, connect the tool, and test again before anybody real uses it.</p>
+<p>You have three honest choices after the checks. Start free. Pay later if you outgrow free. Or pass and keep your names where they are. Passing is a real choice, and nobody should rush you out of it.</p></section>
+<section><h2 id="questions">Want the checklist by email?</h2>
+<p>Want the three checks on one page? Count your people, count your names, decide about the branding, then test your form before anybody real uses it. I will email the checklist and send the next checked find when there is one worth your time. No card. No selling your email. Leave any time with one click.</p>
+<p>Your email stays with Tech Worth Knowing for the checklist and checked finds. It is never sold.</p></section>
+<nav class="keep-reading" aria-label="Keep reading"><section class="twk-share" data-share-row aria-label="Share this article">
+<p class="cap">Know somebody setting this up for their business?</p>
+<p class="sub">Send them this before the form goes live.</p>
+<div class="row"><a class="ibtn" href="https://www.threads.com/intent/post?text=HubSpot%20Free%20Checklist%3A%20Check%20These%20Three%20Things%20First&url=https%3A%2F%2Fkelli-dotcom.github.io%2Fworth-knowing%2Fhubspot-free-checklist.html" target="_blank" rel="noopener" aria-label="Share on Threads" title="Share on Threads"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></a><a class="ibtn keepink" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fkelli-dotcom.github.io%2Fworth-knowing%2Fhubspot-free-checklist.html" target="_blank" rel="noopener" aria-label="Share on LinkedIn" title="Share on LinkedIn"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg></a><button class="ibtn copyBtn" type="button" data-url="https://kelli-dotcom.github.io/worth-knowing/hubspot-free-checklist.html" aria-label="Copy link" title="Copy link"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg></button><a class="ibtn" href="sms:?&body=HubSpot%20Free%20Checklist%3A%20Check%20These%20Three%20Things%20First%20https%3A//kelli-dotcom.github.io/worth-knowing/hubspot-free-checklist.html" aria-label="Share by text" title="Share by text"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 22V4q0-.825.588-1.412T4 2h16q.825 0 1.413.588T22 4v12q0 .825-.587 1.413T20 18H6z"/><circle class="dot" cx="7.5" cy="10" r="1.35"/><circle class="dot" cx="12" cy="10" r="1.35"/><circle class="dot" cx="16.5" cy="10" r="1.35"/></svg></a><a class="ibtn" href="mailto:?subject=HubSpot%20Free%20Checklist%3A%20Check%20These%20Three%20Things%20First&body=HubSpot%20Free%20Checklist%3A%20Check%20These%20Three%20Things%20First%20https%3A//kelli-dotcom.github.io/worth-knowing/hubspot-free-checklist.html" aria-label="Share by email" title="Share by email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></a></div>
+<p class="copyMsg" role="status" aria-live="polite"></p>
+</section>
+<script data-share-row>document.querySelectorAll('.twk-share .copyBtn').forEach(function(b){b.addEventListener('click',async function(){var msg=b.closest('.twk-share').querySelector('.copyMsg');try{await navigator.clipboard.writeText(b.dataset.url);msg.textContent='Link copied. Send it to your person.';}catch(e){msg.textContent=b.dataset.url;}});});</script>
+<h2>Keep reading</h2><ul><li><a href="hubspot-free-tools.html">Back to Business Owners, Test Your Form Before Your Customers Do</a></li><li><a href="hubspot-free-limits-starter-price.html">HubSpot free limits and Starter price, checked</a></li><li><a href="hubspot-academy-free-school.html">HubSpot Academy free school, checked</a></li></ul></nav>
+<section><h2>Sources</h2><p>HubSpot pricing and free CRM pages, checked December 24, 2026. No affiliate application has been made and no affiliate link sits on this page.</p><p>This page shares my research and is not affiliated with HubSpot. Prices and limits change, so check HubSpot before you sign up or pay.</p></section>
+<section aria-label="Subscribe by email" style="border-top:2px solid var(--ink);padding:24px 0 8px;margin:32px 0"><h2>Get the next find by email</h2><div data-lazy-script="https://tech-worth-knowing.kit.com/aa349711de/index.js" data-uid="aa349711de"></div></section>
+<h2>Tell me what you think</h2><p>Which check would stop you first, people, names, or branding? Tell me in the comments. You don't need an account to comment. Please be kind. I read every comment.</p>
+<div id="echothread" data-shortname="tech-worth-knowing" data-api-key="9zyjXKZZF9gVqsQEG6cIlH0QR5T2Nu4fayJwonczaug" data-identifier="hubspot-free-checklist"></div><div data-lazy-script="https://cdn.echothread.io/widget.js"></div>
+</article></div>
+<footer class="page">Information checked December 24, 2026. Prices and limits may change.<br>© 2026 Kelli Reeves-Jennings. Words and images on this page are mine. Share the link. Do not copy the article or images as your own.<br><a href="hubspot-free-tools.html">Main HubSpot article</a> · <a href="https://kelli-dotcom.github.io/worth-knowing/">Home</a></footer>
+<script>(function(){function load(el){if(el.dataset.loaded)return;el.dataset.loaded='1';var s=document.createElement('script');s.src=el.dataset.lazyScript;s.async=true;if(el.dataset.uid)s.dataset.uid=el.dataset.uid;el.appendChild(s)}var els=document.querySelectorAll('[data-lazy-script]');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){load(e.target);io.unobserve(e.target)}})},{rootMargin:'600px 0px'});els.forEach(function(el){io.observe(el)})}else{els.forEach(load)}})();</script>
+</main><script>/* approved menu + circadian Dec 29 2026: one theme system, Day Auto Night, Auto minute by minute */
+(function(){
+var DAY={bg:'#f6ecd7',paper:'#faf2e1',ink:'#161616',muted:'#44403a',line:'#d8c9a8',soft:'#efe3c8'};
+var NIGHT={bg:'#121212',paper:'#1a1a1a',ink:'#f6ecd7',muted:'#a8a29a',line:'#333333',soft:'#1c1c1c'};
+var DAWN={bg:'#e8d9bd',paper:'#f2e6cb',ink:'#161616',muted:'#44403a',line:'#cdbb96',soft:'#efe3c8'};
+var DUSK={bg:'#e3cfae',paper:'#eeddc0',ink:'#161616',muted:'#44403a',line:'#c4ab82',soft:'#e8d9bd'};
+var stops=[[0,NIGHT],[5,NIGHT],[7,DAWN],[9,DAY],[16,DAY],[18,DUSK],[20,NIGHT],[24,NIGHT]];
+function rgb(h){return [1,3,5].map(function(i){return parseInt(h.slice(i,i+2),16)})}
+function mix(a,b,t){var A=rgb(a),B=rgb(b);return 'rgb('+A.map(function(v,i){return Math.round(v+(B[i]-v)*t)}).join(',')+')'}
+function paletteAt(minutes){var h=minutes/60;for(var i=0;i<stops.length-1;i++){var h1=stops[i][0],p1=stops[i][1],h2=stops[i+1][0],p2=stops[i+1][1];if(h>=h1&&h<=h2){var t=h2===h1?0:(h-h1)/(h2-h1),out={};for(var k in p1)out[k]=mix(p1[k],p2[k],t);return out}}return DAY}
+function brightOf(c){var n=c.match(/\d+/g).map(Number);return (.2126*n[0]+.7152*n[1]+.0722*n[2])/255}
+var mode='auto',timer=null;
+function applyPalette(p){var r=document.documentElement.style,bright=brightOf(p.bg)>.52;
+r.setProperty('--bg',p.bg);r.setProperty('--paper',p.paper);r.setProperty('--card',p.paper);r.setProperty('--ink',p.ink);r.setProperty('--muted',p.muted);r.setProperty('--line',p.line);r.setProperty('--soft',p.soft);
+r.setProperty('--red','#d71920');r.setProperty('--red-dark',bright?'#7f0a10':'#f0937f');r.setProperty('--teal',bright?'#173f37':'#9fc9bd');r.setProperty('--lime',bright?'#e6dfae':'#2e4030');
+r.setProperty('--ink-panel',p.ink);r.setProperty('--ink-soft',p.ink);r.setProperty('--ink-lime',p.ink);r.setProperty('--muted-panel',p.muted);r.setProperty('--muted-lime',p.muted);r.setProperty('--red-dark-panel',bright?'#7f0a10':'#f0937f');r.setProperty('--red-dark-lime',bright?'#7f0a10':'#f0937f');
+document.documentElement.dataset.contrast=bright?'dark-words':'light-words';
+var tc=document.querySelector('meta[name="theme-color"]');if(tc)tc.setAttribute('content',p.paper);return bright}
+var sky=document.getElementById('skySwitch'),words=document.getElementById('skyWords'),out=document.getElementById('themeOut');
+var pos={day:0,auto:1,night:2};
+function autoWords(d,p){var b=brightOf(p.bg),h=d.getHours()+d.getMinutes()/60;
+if(b<=.25)return 'Auto follows the day. Dark right now.';
+if(h>=5&&h<9)return 'Auto follows the day. Dawn light right now.';
+if(h>=16&&h<20)return 'Auto follows the day. Dusk light right now.';
+return 'Auto follows the day. Light right now.'}
+function applyMode(){var p;
+if(mode==='day')p=paletteAt(12*60);
+else if(mode==='night')p=paletteAt(0);
+else{var d=new Date();p=paletteAt(d.getHours()*60+d.getMinutes());if(out)out.textContent=autoWords(d,p)}
+applyPalette(p);return p}
+function setTheme(name){mode=name;window.__twkTheme=(name==='auto')?null:name;
+if(sky)sky.dataset.pos=pos[name];
+document.body.dataset.mode=name;document.documentElement.dataset.mode=name;
+if(words)words.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.theme===name))});
+if(out&&name==='day')out.textContent='Bright all day.';
+if(out&&name==='night')out.textContent='Easy on your eyes at night.';
+applyMode();clearInterval(timer);if(name==='auto')timer=setInterval(applyMode,30000)}
+window.__twkPaint=applyMode;
+document.querySelectorAll('[data-theme]').forEach(function(b){b.addEventListener('click',function(){setTheme(b.dataset.theme)})});
+setTheme('auto');
+var btn=document.getElementById('menuBtn'),panel=document.getElementById('siteMenu'),scrim=document.getElementById('menuScrim');
+function setOpen(open){if(panel)panel.classList.toggle('open',open);document.body.classList.toggle('m2-open',open);
+if(btn){btn.setAttribute('aria-expanded',String(open));btn.setAttribute('aria-label',open?'Close menu':'Open menu')}}
+if(btn&&panel)btn.addEventListener('click',function(){setOpen(!panel.classList.contains('open'))});
+if(scrim)scrim.addEventListener('click',function(){setOpen(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&panel&&panel.classList.contains('open')){setOpen(false);if(btn)btn.focus()}});
+var articles=[
+["Nobody shouted about this free AI training. I checked the fine print.","Learn Free","verizon-free-ai-training.html","verizon ai training learn free course"],
+["HubSpot Academy Free School, Checked","Learn Free","hubspot-academy-free-school.html","hubspot academy school courses learn"],
+["ChatGPT can teach you data. So why does DataCamp exist?","Learn Free","datacamp-free-data-skills.html","datacamp data chatgpt learn skills"],
+["Before WGU, check your transfer credits first","Learn Free","wgu-transfer-credits.html","wgu college transfer credits school"],
+["Your library card already paid for classes, movies, and books. Check the doors.","Learn Free and Save Money","library-card-doors.html","library card free classes movies books"],
+["You do not need to know how yet. You need to know it has to be you.","Build Free","bolt-new-free-plan-build-before-you-feel-ready.html","bolt website app build idea free"],
+["Business owners, test your form before your customers do","Build Free","hubspot-free-tools.html","hubspot business form customers tools"],
+["HubSpot Free Limits and Starter Price, Checked","Build Free","hubspot-free-limits-starter-price.html","hubspot limits price starter free stops"],
+["HubSpot Free Checklist: check these three things first","Build Free","hubspot-free-checklist.html","hubspot checklist check first"],
+["My agents needed voices. Free would not let me publish.","Create Free","elevenlabs-free-plan.html","elevenlabs voices audio publish create"],
+["Cash App Taxes says free. I checked where free stops.","Save Money","cash-app-taxes-free.html","cash app taxes tax free money"],
+["Transit Royale, free if you cannot afford it","Save Money","transit-royale-in-philly.html","transit bus pass ride free money"]];
+var input=document.getElementById('menuSearch'),results=document.getElementById('menuResults');
+if(input&&results){input.addEventListener('input',function(){var q=input.value.trim().toLowerCase();
+if(!q){results.className='m2-results';results.innerHTML='';return}
+var hits=articles.filter(function(a){return (a[0]+' '+a[1]+' '+a[3]).toLowerCase().indexOf(q)>-1});
+results.innerHTML=hits.length?hits.map(function(a){return '<li><a role="option" href="'+a[2]+'">'+a[0]+'</a></li>'}).join(''):'<li class="m2-none">I have not checked that one yet. Try a plainer word.</li>';
+results.className='m2-results show'})}
+})();
+</script><style>/* Solid top + no-scroll phone menu Dec 29 2026: bar opaque, browser tint follows bar, menu fits visible phone area */
+html,body{background-color:var(--bg,#f6ecd7)}
+.twk-masthead{background-color:var(--paper,#faf2e1)!important;background-image:none!important;opacity:1!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+@media(max-width:560px){
+.m2-inner{padding:4px 22px 2px!important}
+.m2-search{height:38px!important;margin:0!important}
+.m2-search input{min-height:38px!important}
+.m2-results{top:42px}
+.m2-lanes{margin-top:8px!important}
+.m2-lane{min-height:40px!important}
+.m2-theme{margin-top:8px!important}
+.m2-theme-label{margin-bottom:2px!important}
+.m2-sky{height:44px!important}
+.m2-orb{width:33px!important;height:33px!important;top:5.5px!important}
+.m2-sky[data-pos="1"] .m2-orb{transform:translateX(calc((100cqw - 45px)/2))}
+.m2-sky[data-pos="2"] .m2-orb{transform:translateX(calc(100cqw - 45px))}
+.m2-words button{min-height:36px!important;padding:0!important}
+.m2-door{margin-top:6px!important;min-height:40px!important}
+.m2-small{min-height:36px!important}
+}
+</style><style id="twk-spacing-repair-20261229">/* Spacing repair Dec 29 2026: legacy .site-menu a must not inflate m2 menu */
+.site-menu.m2-panel a.m2-lane{display:flex!important;align-items:center!important;padding:0!important;margin:0!important;font-family:"Public Sans",system-ui,sans-serif!important;letter-spacing:normal!important;line-height:1.1!important}
+.site-menu.m2-panel a.m2-door{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:center!important;gap:10px!important;width:252px!important;max-width:calc(100vw - 44px)!important;margin-left:auto!important;margin-right:auto!important;padding:0 18px!important;font-family:"Public Sans",system-ui,sans-serif!important;letter-spacing:normal!important;line-height:1!important;text-align:center!important}
+.site-menu.m2-panel a.m2-door b{display:inline!important;white-space:nowrap!important;font:700 15px/1 "Public Sans",system-ui,sans-serif!important;letter-spacing:.01em!important;margin:0!important;padding:0!important}
+.site-menu.m2-panel a.m2-door .go{display:inline!important;white-space:nowrap!important;line-height:1!important;margin:0!important;padding:0!important}
+.site-menu.m2-panel .m2-small a{display:inline-flex!important;align-items:center!important;padding:0!important;margin:0!important;line-height:1!important}
+.site-menu.m2-panel .m2-results a{padding:8px 12px!important;font-family:"Public Sans",system-ui,sans-serif!important;letter-spacing:normal!important}
+@media(max-width:560px){
+.site-menu.m2-panel .m2-inner{padding:4px 22px 2px!important}
+.site-menu.m2-panel .m2-search{height:36px!important;min-height:36px!important;margin:0!important;padding:0 16px!important}
+.site-menu.m2-panel .m2-search input{height:36px!important;min-height:36px!important;margin:0!important;padding:0!important;line-height:36px!important}
+.site-menu.m2-panel .m2-lanes{margin:6px 0 0!important;padding:0!important}
+.site-menu.m2-panel .m2-lanes li{margin:0!important;padding:0!important}
+.site-menu.m2-panel a.m2-lane{height:38px!important;min-height:38px!important}
+.site-menu.m2-panel a.m2-lane .name{padding-left:16px!important;font-size:17px!important;line-height:1.1!important}
+.site-menu.m2-panel .m2-theme{margin-top:6px!important}
+.site-menu.m2-panel .m2-theme-label{margin:0 0 2px!important;padding:0!important;font-size:12px!important;line-height:14px!important;height:14px!important}
+.site-menu.m2-panel .m2-sky{height:44px!important}
+.site-menu.m2-panel .m2-words button{height:32px!important;min-height:32px!important;padding:0!important;margin:0!important;gap:1px!important;line-height:1!important}
+.site-menu.m2-panel a.m2-door{height:38px!important;min-height:38px!important;margin-top:6px!important}
+.site-menu.m2-panel .m2-small{height:32px!important;min-height:32px!important;margin:0!important;padding:0 0 0 16px!important;gap:20px!important}
+.site-menu.m2-panel .m2-small a{height:32px!important;min-height:32px!important}
+}
+</style></body></html>
