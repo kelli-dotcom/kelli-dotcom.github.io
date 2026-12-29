@@ -9,11 +9,11 @@
 <style>.skip-link{position:absolute;left:-9999px;top:0;background:#101414;color:#fff;padding:10px 16px;z-index:99}.skip-link:focus{left:12px;top:12px}</style>
 <style>/* menu button all pages Dec 26 2026: simplified smaller menu, exact Bolt bar */
 body{padding-top:50px}
-.twk-masthead{position:fixed!important;top:0;left:0;right:0;width:100%;height:50px!important;margin:0!important;padding:0 max(18px,calc((100vw - 780px)/2))!important;display:flex!important;align-items:center!important;justify-content:space-between!important;background:var(--bg,#f3ecd7)!important;color:var(--ink,#171208);border-bottom:1px solid color-mix(in srgb,var(--ink,#171208) 8%,transparent)!important;box-shadow:none!important;z-index:1000}
-.twk-masthead>a{font-size:16px!important;letter-spacing:1.5px!important;height:44px!important;padding:0!important;display:inline-flex!important;align-items:center!important;line-height:1!important;color:var(--ink,#171208)!important}
+.twk-masthead{position:fixed!important;top:0;left:0;right:0;width:100%;height:50px!important;margin:0!important;padding:0 max(18px,calc((100vw - 780px)/2))!important;display:flex!important;align-items:center!important;justify-content:space-between!important;background:var(--bg,#f3ecd7)!important;color:var(--ink,#161616);border-bottom:1px solid color-mix(in srgb,var(--ink,#161616) 8%,transparent)!important;box-shadow:none!important;z-index:1000}
+.twk-masthead>a{font-size:16px!important;letter-spacing:1.5px!important;height:44px!important;padding:0!important;display:inline-flex!important;align-items:center!important;line-height:1!important;color:var(--ink,#161616)!important}
 .twk-masthead>a svg{width:19px!important;height:17px!important;margin:0 1px!important}
-.logo-red,.kmark-red{stroke:#d71920!important}.logo-ink,.kmark-ink{stroke:var(--ink,#171208)!important}
-.menu-btn{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;display:grid!important;place-items:center end!important;align-self:center!important;cursor:pointer;color:var(--ink,#171208)}
+.logo-red,.kmark-red{stroke:#d71920!important}.logo-ink,.kmark-ink{stroke:var(--ink,#161616)!important}
+.menu-btn{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;display:grid!important;place-items:center end!important;align-self:center!important;cursor:pointer;color:var(--ink,#161616)}
 .menu-btn:focus-visible{outline:2px solid #d71920;outline-offset:2px}
 .menu-k{width:32px!important;height:32px!important;display:block!important;overflow:visible!important;transition:transform 180ms ease}
 .menu-btn:active .menu-k{transform:scale(.94)}
@@ -44,14 +44,144 @@ body{padding-top:50px}
 @media(max-width:560px){body{padding-top:48px}.twk-masthead{height:48px!important}.site-menu{top:48px;max-height:calc(100dvh - 48px)}}
 @media(min-width:760px){.menu-inner{padding:0 24px 24px}.menu-lane-row>a{min-height:50px}}
 @media(prefers-reduced-motion:reduce){.menu-k{transition:none!important}}
-</style><style>/* Solid menu bar Dec 28 2026: distinct opaque paper, logo unchanged, Pennypack shadow */ .twk-masthead{background-color:var(--paper,#fbf5e4)!important;background-image:none!important;opacity:1!important;isolation:isolate;z-index:1500!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-bottom:0!important;box-shadow:0 4px 12px rgba(0,0,0,.14)!important;transition:none!important}</style></head><body><a class="skip-link" href="#main">Skip to content</a>
-<div class="page"><div class="twk-masthead" role="banner" aria-label="Tech Worth Knowing" style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #101414;padding:18px 0 14px;margin-bottom:8px;"><a href="./" aria-label="Tech Worth Knowing home" style="display:inline-flex;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:700;letter-spacing:1.5px;line-height:1;color:inherit;text-decoration:none;padding:8px 0">TECH&nbsp;WORTH<svg width="19" height="17" viewBox="0 0 100 110" aria-hidden="true" style="margin:0 1px;flex:none"><g class="logo-red" stroke="#d71920" stroke-width="14"><line x1="50" y1="55" x2="8" y2="14"/><line x1="50" y1="55" x2="8" y2="96"/></g><g class="logo-ink" stroke="currentColor" stroke-width="13"><line x1="50" y1="6" x2="50" y2="104"/><line x1="50" y1="55" x2="92" y2="14"/><line x1="50" y1="55" x2="92" y2="96"/></g></svg>NOWING<sup style="font-size:.55em;letter-spacing:0;vertical-align:super">™</sup></a><button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteMenu"><svg class="menu-k" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><g class="burger" stroke-linecap="butt"><line x1="3" y1="9" x2="29" y2="9" stroke="var(--ink)" stroke-width="2.6"/><line x1="3" y1="16" x2="29" y2="16" stroke="#d71920" stroke-width="2.6"/><line x1="3" y1="23" x2="29" y2="23" stroke="var(--ink)" stroke-width="2.6"/></g><g class="kmark"><g transform="translate(3 1.7) scale(.26)"><g class="kmark-red" stroke="#d71920" stroke-width="14"><line x1="50" y1="55" x2="8" y2="14"/><line x1="50" y1="55" x2="8" y2="96"/></g><g class="kmark-ink" stroke="currentColor" stroke-width="13"><line x1="50" y1="6" x2="50" y2="104"/><line x1="50" y1="55" x2="92" y2="14"/><line x1="50" y1="55" x2="92" y2="96"/></g></g></g></svg></button></div><nav class="site-menu" id="siteMenu" aria-label="Site menu"><div class="menu-inner">
-<div class="menu-top"><div class="menu-search" role="search"><input id="menuSearch" type="search" placeholder="Search the free finds I checked" aria-label="Search the free finds I checked" autocomplete="off"><ul class="menu-results" id="menuResults" hidden></ul></div>
-<div class="menu-theme" role="group" aria-label="Page light"><span>Page light</span><button type="button" data-theme="day" aria-pressed="false">Day</button><button type="button" data-theme="auto" aria-pressed="true">Auto</button><button type="button" data-theme="night" aria-pressed="false">Night</button></div></div>
-<ul class="menu-lanes"><li class="menu-lane"><div class="menu-lane-row"><a href="./">Home</a></div></li><li class="menu-lane"><div class="menu-lane-row"><a href="./#free-courses-and-certificates">Browse Finds</a></div></li><li class="menu-lane active"><div class="menu-lane-row"><a href="./#free-courses-and-certificates" title="Free Online Courses and Certificates">Learn Free</a></div></li><li class="menu-lane"><div class="menu-lane-row"><a href="./#run-your-business" title="Free Business Tools">Build Free</a></div></li><li class="menu-lane"><div class="menu-lane-row"><a href="./#create-without-paying-first" title="Free AI and Creator Tools">Create Free</a></div></li><li class="menu-lane"><div class="menu-lane-row"><a href="./#keep-your-money" title="Ways to Save Money Online">Save Money</a></div></li></ul>
-<div class="menu-small"><a href="./about.html">About</a><a href="./contact.html">Contact</a></div>
-<a class="menu-email" href="https://tech-worth-knowing.kit.com/"><strong>Send me the free finds</strong><span>One good find at a time, checked first.</span></a>
-</div></nav></div>
+</style><style>/* Solid menu bar Dec 28 2026: distinct opaque paper, logo unchanged, Pennypack shadow */ .twk-masthead{background-color:var(--paper,#fbf5e4)!important;background-image:none!important;opacity:1!important;isolation:isolate;z-index:1500!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-bottom:0!important;box-shadow:0 4px 12px rgba(0,0,0,.14)!important;transition:none!important}</style><style>/* approved menu Dec 29 2026: decluttered lanes, exact watermark, ink bar, smaller Day Auto Night toggle */
+:root{--m2-red:#d71920;--m2-panel-ink:#f7eed8;--m2-panel-muted:#a8a29a;--m2-hair:rgba(247,238,216,.14);--m2-ease:cubic-bezier(.22,1,.36,1)}
+.twk-masthead{position:fixed!important;top:0;left:0;right:0;width:100%;height:50px!important;margin:0!important;padding:0 max(18px,calc((100vw - 780px)/2))!important;z-index:1500!important;display:flex!important;align-items:center!important;justify-content:space-between!important;background:var(--paper,#faf2e1)!important;background-image:none!important;opacity:1!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-bottom:0!important;box-shadow:0 4px 12px rgba(0,0,0,.14)!important;color:var(--ink)}
+@media(max-width:560px){.twk-masthead{height:48px!important;padding:0 16px!important}}
+.twk-masthead>a{color:var(--ink)!important}
+.menu-btn{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;color:var(--ink)!important;cursor:pointer;display:grid!important;place-items:center!important}
+.menu-btn:focus-visible{outline:2px solid #d71920;outline-offset:2px}
+.m2-mark{width:28px;height:28px;overflow:visible}
+.m2-mark line{stroke-linecap:butt}
+.m2-burger line{stroke-width:3}
+.m2-burger .l1,.m2-burger .l3{stroke:var(--ink)}
+.m2-burger .l2{stroke:#d71920}
+.m2-openk{opacity:0;transform:scale(.7);transform-origin:center;transition:opacity .35s var(--m2-ease),transform .45s var(--m2-ease)}
+.m2-burger{opacity:1;transition:opacity .25s var(--m2-ease)}
+body.m2-open .m2-openk{opacity:1;transform:scale(1)}
+body.m2-open .m2-burger{opacity:0}
+body.m2-open{overflow:hidden}
+.site-menu.m2-panel{--mf:#161616;position:fixed!important;top:50px;left:0;right:0;bottom:auto;width:100%;margin:0;padding:0!important;z-index:1499;background:linear-gradient(168deg,#1c1c1c 0%,#161616 46%,#121212 100%)!important;color:var(--m2-panel-ink)!important;border:0!important;box-shadow:0 34px 60px rgba(0,0,0,.5),0 6px 18px rgba(0,0,0,.35)!important;overflow:hidden;max-height:calc(100dvh - 50px);overflow-y:auto;overscroll-behavior:contain;opacity:0;visibility:hidden;pointer-events:none;clip-path:inset(0 0 100% 0);transition:opacity .3s ease,clip-path .55s var(--m2-ease),visibility 0s .55s}
+@media(max-width:560px){.site-menu.m2-panel{top:48px;max-height:calc(100dvh - 48px)}}
+.site-menu.m2-panel.open{opacity:1;visibility:visible;pointer-events:auto;clip-path:inset(0 0 0 0);transition:opacity .3s ease,clip-path .55s var(--m2-ease)}
+body[data-mode="day"] .site-menu.m2-panel{background:linear-gradient(168deg,#202020 0%,#181818 52%,#121212 100%)!important}
+body[data-mode="auto"] .site-menu.m2-panel{background:linear-gradient(168deg,#1e1e1e 0%,#171717 52%,#111111 100%)!important}
+body[data-mode="night"] .site-menu.m2-panel{background:linear-gradient(168deg,#1a1a1a 0%,#141414 52%,#0f0f0f 100%)!important}
+.m2-watermark{position:absolute;right:-150px;top:150px;width:300px;height:330px;pointer-events:none}
+.m2-watermark .ghost{stroke:#f7eed8}
+.m2-watermark .ghost-red{stroke:#d71920}
+.m2-inner{position:relative;padding:16px max(22px,calc((100vw - 780px)/2)) 10px}
+@media(max-width:560px){.m2-inner{padding:16px 22px 10px}}
+.m2-search-wrap{position:relative}
+.m2-search{display:flex;align-items:center;gap:10px;border:1px solid rgba(247,238,216,.22);background:rgba(247,238,216,.045);padding:0 12px;height:44px}
+.m2-search:focus-within{border-color:rgba(247,238,216,.55)}
+.m2-search input{flex:1;min-width:0;background:none;border:0;color:var(--m2-panel-ink);font:400 16px "Public Sans",system-ui,sans-serif;min-height:44px}
+.m2-search input::placeholder{color:var(--m2-panel-muted)}
+.m2-search input:focus{outline:none}
+.m2-results{position:absolute;left:0;right:0;top:46px;z-index:5;background:#1a1a1a;border:1px solid rgba(247,238,216,.25);max-height:220px;overflow:auto;display:none;list-style:none;margin:0;padding:0}
+.m2-results.show{display:block}
+.m2-results a{display:flex;align-items:center;min-height:44px;padding:8px 12px;color:var(--m2-panel-ink);text-decoration:none;font-size:14px;border-bottom:1px solid var(--m2-hair)}
+.m2-results a:hover,.m2-results a:focus-visible{background:rgba(247,238,216,.08)}
+.m2-results .m2-none{padding:12px;color:var(--m2-panel-muted);font-size:14px}
+.m2-lanes{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid var(--m2-hair)}
+.m2-lanes li{margin:0;padding:0}
+.m2-lane{display:flex;align-items:center;min-height:48px;padding:0 2px;border-bottom:1px solid var(--m2-hair);color:var(--m2-panel-ink)!important;text-decoration:none;position:relative;font-family:"Public Sans",system-ui,sans-serif}
+.m2-lane .name{font-size:18px;font-weight:800;letter-spacing:-.015em;line-height:1.1}
+.m2-lane.active .name::before{content:"";display:inline-block;width:7px;height:7px;background:#d71920;margin-right:9px;vertical-align:3px}
+.m2-lane::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:0;background:#d71920;transition:width .4s var(--m2-ease)}
+.m2-lane:hover::after,.m2-lane:focus-visible::after{width:100%}
+.m2-theme{margin-top:14px}
+.m2-theme-label{text-align:center;color:var(--m2-panel-muted);margin:0 0 6px;font-size:12.5px;font-family:"Public Sans",system-ui,sans-serif}
+.m2-sky{position:relative;width:min(252px,100%);height:48px;margin:0 auto;border-radius:999px;overflow:hidden;cursor:pointer;background:#111111;container-type:inline-size;box-shadow:inset 0 3px 14px rgba(0,0,0,.65),inset 0 -2px 3px rgba(255,248,230,.14),inset 2px 0 6px rgba(0,0,0,.35),0 14px 28px rgba(0,0,0,.45),0 1px 0 rgba(247,238,216,.12)}
+.m2-sky .sky{position:absolute;inset:0;opacity:0;transition:opacity .7s var(--m2-ease)}
+.m2-sky .sky-day{background:linear-gradient(180deg,#6fb7e8 0%,#a8d8f2 45%,#f7e3ae 100%)}
+.m2-sky .sky-dusk{background:linear-gradient(180deg,#3d3a6e 0%,#8a5a8e 42%,#f2a65a 78%,#f7c873 100%)}
+.m2-sky .sky-night{background:linear-gradient(180deg,#070d24 0%,#101c42 55%,#1d2a52 100%)}
+.m2-sky[data-pos="0"] .sky-day,.m2-sky[data-pos="1"] .sky-dusk,.m2-sky[data-pos="2"] .sky-night{opacity:1}
+.m2-cloud{position:absolute;background:rgba(255,255,255,.92);border-radius:999px;box-shadow:9px 2px 0 -2px rgba(255,255,255,.85),-8px 3px 0 -3px rgba(255,255,255,.8);transition:transform .9s var(--m2-ease),opacity .7s}
+.m2-cloud.c1{width:34px;height:11px;left:64px;top:9px}.m2-cloud.c2{width:26px;height:9px;left:138px;top:27px;opacity:.85}
+.m2-sky[data-pos="1"] .m2-cloud{transform:translateX(-18px);opacity:.45}
+.m2-sky[data-pos="2"] .m2-cloud{transform:translateX(-48px);opacity:0}
+.m2-stars{position:absolute;inset:0;opacity:0;transition:opacity .8s var(--m2-ease)}
+.m2-sky[data-pos="1"] .m2-stars{opacity:.55}.m2-sky[data-pos="2"] .m2-stars{opacity:1}
+.m2-stars i{position:absolute;width:8px;height:8px;background:#fff8e6;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+.m2-stars i:nth-child(3n){width:5px;height:5px}.m2-stars i:nth-child(4n){width:10px;height:10px}
+.m2-orb{position:absolute;top:5.5px;left:6px;width:37px;height:37px;border-radius:50%;z-index:3;transition:transform .75s var(--m2-ease);box-shadow:6px 7px 16px rgba(0,0,0,.5),-3px -3px 9px rgba(255,248,230,.10),inset 0 -6px 12px rgba(0,0,0,.20),inset 0 4px 8px rgba(255,255,255,.55)}
+.m2-sky[data-pos="1"] .m2-orb{transform:translateX(calc((100cqw - 49px)/2))}
+.m2-sky[data-pos="2"] .m2-orb{transform:translateX(calc(100cqw - 49px))}
+.m2-orb .face{position:absolute;inset:0;border-radius:50%;transition:opacity .6s var(--m2-ease);opacity:0}
+.m2-orb .sun{background:radial-gradient(circle at 36% 32%,#fff3b0 0%,#ffd23e 45%,#f59e0b 100%)}
+.m2-orb .duskface{background:radial-gradient(circle at 34% 32%,#fff3b0 0%,#ffd23e 42%,#f59e0b 62%,#7a5a9e 100%)}
+.m2-orb .duskface::after{content:"";position:absolute;inset:5px;border-radius:50%;box-shadow:inset -8px 2px 0 0 rgba(255,246,221,.92);transform:rotate(-16deg)}
+.m2-orb .moon::before{content:"";position:absolute;inset:2px;border-radius:50%;box-shadow:inset -13px 3px 0 0 #fff6dd;transform:rotate(-16deg);filter:drop-shadow(0 0 8px rgba(255,246,221,.55))}
+.m2-sky[data-pos="0"] .m2-orb .sun,.m2-sky[data-pos="1"] .m2-orb .duskface,.m2-sky[data-pos="2"] .m2-orb .moon{opacity:1}
+.m2-sky .tap{position:absolute;top:0;bottom:0;width:33.34%;z-index:4;border:0;background:none;cursor:pointer;padding:0;min-height:44px}
+.m2-sky .tap:nth-of-type(1){left:0}.m2-sky .tap:nth-of-type(2){left:33.33%}.m2-sky .tap:nth-of-type(3){right:0}
+.m2-words{display:grid;grid-template-columns:1fr 1fr 1fr;width:min(252px,100%);margin:0 auto}
+.m2-words button{border:0;background:none;cursor:pointer;min-height:44px;padding:4px 0 0;font:800 12.5px "Public Sans",system-ui,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--m2-panel-muted);display:flex;flex-direction:column;align-items:center;gap:4px;transition:color .35s var(--m2-ease)}
+.m2-words button:first-child{align-items:flex-start;padding-left:8px}
+.m2-words button:last-child{align-items:flex-end;padding-right:8px}
+.m2-words button::before{content:"";width:7px;height:7px;background:transparent}
+.m2-words button[aria-pressed="true"]{color:var(--m2-panel-ink)}
+.m2-words button[aria-pressed="true"]::before{background:#d71920}
+.m2-door{margin-top:12px;display:flex;align-items:center;gap:12px;min-height:48px;background:#d71920;color:#fff!important;text-decoration:none;padding:8px 14px;box-shadow:0 12px 26px rgba(215,25,32,.32);font-family:"Public Sans",system-ui,sans-serif}
+.m2-door b{font-size:15px;font-weight:800;display:block}
+.m2-door .go{margin-left:auto;font-size:19px;font-weight:800}
+.m2-small{display:flex;align-items:center;gap:20px;min-height:44px;margin:0;font:500 11px "IBM Plex Mono",monospace;letter-spacing:.16em;text-transform:uppercase}
+.m2-small a{color:var(--m2-panel-muted)!important;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.m2-small a:hover{color:var(--m2-panel-ink)!important}
+.m2-scrim{position:fixed;inset:50px 0 0;background:rgba(0,0,0,.38);opacity:0;pointer-events:none;transition:opacity .45s var(--m2-ease);z-index:1498}
+@media(max-width:560px){.m2-scrim{inset:48px 0 0}}
+body.m2-open .m2-scrim{opacity:1;pointer-events:auto}
+.m2-cloud{animation:m2CloudDrift 9s ease-in-out infinite alternate}
+.m2-cloud.c2{animation-duration:12s;animation-delay:-4s}
+@keyframes m2CloudDrift{from{translate:-6px 0}to{translate:14px 0}}
+.m2-stars i{animation:m2StarTwinkle 2.8s ease-in-out infinite alternate}
+.m2-stars i:nth-child(3n){animation-delay:-.9s;animation-duration:3.4s}
+.m2-stars i:nth-child(4n){animation-delay:-1.7s;animation-duration:2.3s}
+@keyframes m2StarTwinkle{from{opacity:.35;scale:.82}to{opacity:1;scale:1.08}}
+@media(prefers-reduced-motion:reduce){.m2-cloud,.m2-stars i{animation:none!important}.site-menu.m2-panel,.m2-openk,.m2-burger,.m2-sky .sky,.m2-cloud,.m2-stars,.m2-orb,.m2-orb .face,.m2-lane::after,.m2-scrim{transition:none!important}}
+</style></head><body><a class="skip-link" href="#main">Skip to content</a>
+<div class="page"><div class="twk-masthead" role="banner" aria-label="Tech Worth Knowing" style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:2px solid #101414;padding:18px 0 14px;margin-bottom:8px;"><a href="./" aria-label="Tech Worth Knowing home" style="display:inline-flex;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:700;letter-spacing:1.5px;line-height:1;color:inherit;text-decoration:none;padding:8px 0">TECH&nbsp;WORTH<svg width="19" height="17" viewBox="0 0 100 110" aria-hidden="true" style="margin:0 1px;flex:none"><g class="logo-red" stroke="#d71920" stroke-width="14"><line x1="50" y1="55" x2="8" y2="14"/><line x1="50" y1="55" x2="8" y2="96"/></g><g class="logo-ink" stroke="currentColor" stroke-width="13"><line x1="50" y1="6" x2="50" y2="104"/><line x1="50" y1="55" x2="92" y2="14"/><line x1="50" y1="55" x2="92" y2="96"/></g></svg>NOWING<sup style="font-size:.55em;letter-spacing:0;vertical-align:super">™</sup></a><button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="siteMenu"><svg class="m2-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><g class="m2-burger"><line class="l1" x1="3" y1="9" x2="29" y2="9"/><line class="l2" x1="3" y1="16" x2="29" y2="16"/><line class="l3" x1="3" y1="23" x2="29" y2="23"/></g><g class="m2-openk"><g stroke="#d71920" stroke-width="4"><line x1="16" y1="16" x2="4" y2="5"/><line x1="16" y1="16" x2="4" y2="27"/></g><g stroke="currentColor" stroke-width="3.7"><line x1="16" y1="3" x2="16" y2="29"/><line x1="16" y1="16" x2="28" y2="5"/><line x1="16" y1="16" x2="28" y2="27"/></g></g></svg></button></div><nav class="site-menu m2-panel" id="siteMenu" aria-label="Site menu">
+<svg class="m2-watermark" viewBox="0 0 100 110" aria-hidden="true"><defs><mask id="wmInkCut" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="110"><rect x="0" y="0" width="100" height="110" fill="#fff"/><g stroke="#000" stroke-width="13"><line x1="50" y1="6" x2="50" y2="104"/><line x1="50" y1="55" x2="92" y2="14"/><line x1="50" y1="55" x2="92" y2="96"/></g></mask></defs><g class="ghost-red" stroke-width="14" opacity=".10" mask="url(#wmInkCut)"><line x1="50" y1="55" x2="8" y2="14"/><line x1="50" y1="55" x2="8" y2="96"/></g><g class="ghost" stroke-width="13" opacity=".05"><line x1="50" y1="6" x2="50" y2="104"/><line x1="50" y1="55" x2="92" y2="14"/><line x1="50" y1="55" x2="92" y2="96"/></g></svg>
+<div class="m2-inner">
+<div class="m2-search-wrap">
+<label class="m2-search">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f7eed8" stroke-width="2.2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><line x1="15.5" y1="15.5" x2="21" y2="21"/></svg>
+<input id="menuSearch" type="search" placeholder="Search the free finds I checked" aria-label="Search the free finds I checked" autocomplete="off">
+</label>
+<ul class="m2-results" id="menuResults" role="listbox" aria-label="Finds that match your words"></ul>
+</div>
+<ul class="m2-lanes">
+<li><a class="m2-lane" href="./"><span class="name">Home</span></a></li>
+<li><a class="m2-lane" href="./#free-courses-and-certificates"><span class="name">Browse Finds</span></a></li>
+<li><a class="m2-lane active" href="./#free-courses-and-certificates" title="Free Online Courses and Certificates" aria-current="page"><span class="name">Learn Free</span></a></li>
+<li><a class="m2-lane" href="./#run-your-business" title="Free Business Tools"><span class="name">Build Free</span></a></li>
+<li><a class="m2-lane" href="./#create-without-paying-first" title="Free AI and Creator Tools"><span class="name">Create Free</span></a></li>
+<li><a class="m2-lane" href="./#keep-your-money" title="Ways to Save Money Online"><span class="name">Save Money</span></a></li>
+</ul>
+<div class="m2-theme">
+<p class="m2-theme-label"><output id="themeOut">Auto follows the day, minute by minute.</output></p>
+<div class="m2-sky" id="skySwitch" data-pos="1" role="group" aria-label="Page light: Day, Auto, or Night">
+<span class="sky sky-day" aria-hidden="true"></span><span class="sky sky-dusk" aria-hidden="true"></span><span class="sky sky-night" aria-hidden="true"></span>
+<span class="m2-stars" aria-hidden="true"><i style="left:8%;top:22%"></i><i style="left:18%;top:58%"></i><i style="left:27%;top:14%"></i><i style="left:38%;top:42%"></i><i style="left:50%;top:18%"></i><i style="left:60%;top:60%"></i><i style="left:70%;top:20%"></i><i style="left:80%;top:44%"></i><i style="left:90%;top:24%"></i><i style="left:14%;top:78%"></i><i style="left:46%;top:80%"></i><i style="left:84%;top:76%"></i></span>
+<span class="m2-cloud c1" aria-hidden="true"></span><span class="m2-cloud c2" aria-hidden="true"></span>
+<span class="m2-orb" aria-hidden="true"><span class="face sun"></span><span class="face duskface"></span><span class="face moon"></span></span>
+<button class="tap" type="button" data-theme="day" aria-label="Day"></button>
+<button class="tap" type="button" data-theme="auto" aria-label="Auto, follows the day"></button>
+<button class="tap" type="button" data-theme="night" aria-label="Night"></button>
+</div>
+<div class="m2-words" id="skyWords" role="group" aria-label="Choose how bright the page is">
+<button type="button" data-theme="day" aria-pressed="false">Day</button>
+<button type="button" data-theme="auto" aria-pressed="true">Auto</button>
+<button type="button" data-theme="night" aria-pressed="false">Night</button>
+</div>
+</div>
+<a class="m2-door" href="https://tech-worth-knowing.kit.com/"><b>Send me the free finds</b><span class="go" aria-hidden="true">→</span></a>
+<p class="m2-small"><a href="./about.html">About</a><a href="./contact.html">Contact</a></p>
+</div>
+</nav>
+<div class="m2-scrim" id="menuScrim"></div></div>
 <main id="main" tabindex="-1"><header class="hero page"><div><div class="meta"><span>December 24, 2026</span><span>3-minute read</span></div>
 <h1>HubSpot Academy Free School, Checked</h1><p class="dek">The school door is open. Every certificate still needs its own check.</p></div><figure class="signal"><img src="assets/hubspot-middle-loft-20261224.webp" alt="Asian woman business owner learning at her laptop in her red-brick loft office while a white man customer leans in explaining" width="960" height="720" loading="eager" decoding="async"></figure></header>
 <div class="page article-grid"><aside class="toc" aria-label="Article contents"><p>On this page</p><a href="#plain-answer">The plain answer</a><a href="#questions">Questions people ask</a><a href="hubspot-free-tools.html">Main HubSpot article</a></aside>
@@ -75,11 +205,52 @@ body{padding-top:50px}
 </article></div>
 <footer class="page">Information checked December 24, 2026. Prices and limits may change.<br>© 2026 Kelli Reeves-Jennings. Words and images on this page are mine. Share the link. Do not copy the article or images as your own.<br><a href="hubspot-free-tools.html">Main HubSpot article</a> · <a href="https://kelli-dotcom.github.io/worth-knowing/">Home</a></footer>
 <script>(function(){function load(el){if(el.dataset.loaded)return;el.dataset.loaded='1';var s=document.createElement('script');s.src=el.dataset.lazyScript;s.async=true;if(el.dataset.uid)s.dataset.uid=el.dataset.uid;el.appendChild(s)}var els=document.querySelectorAll('[data-lazy-script]');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){load(e.target);io.unobserve(e.target)}})},{rootMargin:'600px 0px'});els.forEach(function(el){io.observe(el)})}else{els.forEach(load)}})();</script>
-</main><script>(function(){var b=document.getElementById('menuBtn'),m=document.getElementById('siteMenu');if(!b||!m)return;
-function setOpen(open){m.classList.toggle('open',open);b.setAttribute('aria-expanded',open);b.setAttribute('aria-label',open?'Close menu':'Open menu');document.body.style.overflow=open?'hidden':'';if(open){var s=document.getElementById('menuSearch');if(s&&matchMedia('(min-width:760px)').matches)s.focus()}}
-b.addEventListener('click',function(){setOpen(!m.classList.contains('open'))});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('open')){setOpen(false);b.focus()}});
-m.querySelectorAll('.menu-plus').forEach(function(btn){btn.addEventListener('click',function(){var sub=document.getElementById(btn.getAttribute('aria-controls'));var open=sub.hidden;sub.hidden=!open;btn.setAttribute('aria-expanded',open);btn.textContent=open?'\u2212':'+';btn.setAttribute('aria-label',(open?'Hide ':'Show ')+btn.getAttribute('aria-label').replace(/^(Show|Hide) /,''))})});
+</main><script>/* approved menu + circadian Dec 29 2026: one theme system, Day Auto Night, Auto minute by minute */
+(function(){
+var DAY={bg:'#f6ecd7',paper:'#faf2e1',ink:'#161616',muted:'#44403a',line:'#d8c9a8',soft:'#efe3c8'};
+var NIGHT={bg:'#121212',paper:'#1a1a1a',ink:'#f6ecd7',muted:'#a8a29a',line:'#333333',soft:'#1c1c1c'};
+var DAWN={bg:'#e8d9bd',paper:'#f2e6cb',ink:'#161616',muted:'#44403a',line:'#cdbb96',soft:'#efe3c8'};
+var DUSK={bg:'#e3cfae',paper:'#eeddc0',ink:'#161616',muted:'#44403a',line:'#c4ab82',soft:'#e8d9bd'};
+var stops=[[0,NIGHT],[5,NIGHT],[7,DAWN],[9,DAY],[16,DAY],[18,DUSK],[20,NIGHT],[24,NIGHT]];
+function rgb(h){return [1,3,5].map(function(i){return parseInt(h.slice(i,i+2),16)})}
+function mix(a,b,t){var A=rgb(a),B=rgb(b);return 'rgb('+A.map(function(v,i){return Math.round(v+(B[i]-v)*t)}).join(',')+')'}
+function paletteAt(minutes){var h=minutes/60;for(var i=0;i<stops.length-1;i++){var h1=stops[i][0],p1=stops[i][1],h2=stops[i+1][0],p2=stops[i+1][1];if(h>=h1&&h<=h2){var t=h2===h1?0:(h-h1)/(h2-h1),out={};for(var k in p1)out[k]=mix(p1[k],p2[k],t);return out}}return DAY}
+function brightOf(c){var n=c.match(/\d+/g).map(Number);return (.2126*n[0]+.7152*n[1]+.0722*n[2])/255}
+var mode='auto',timer=null;
+function applyPalette(p){var r=document.documentElement.style,bright=brightOf(p.bg)>.52;
+r.setProperty('--bg',p.bg);r.setProperty('--paper',p.paper);r.setProperty('--card',p.paper);r.setProperty('--ink',p.ink);r.setProperty('--muted',p.muted);r.setProperty('--line',p.line);r.setProperty('--soft',p.soft);
+r.setProperty('--red','#d71920');r.setProperty('--red-dark',bright?'#7f0a10':'#f0937f');r.setProperty('--teal',bright?'#173f37':'#9fc9bd');r.setProperty('--lime',bright?'#e6dfae':'#2e4030');
+r.setProperty('--ink-panel',p.ink);r.setProperty('--ink-soft',p.ink);r.setProperty('--ink-lime',p.ink);r.setProperty('--muted-panel',p.muted);r.setProperty('--muted-lime',p.muted);r.setProperty('--red-dark-panel',bright?'#7f0a10':'#f0937f');r.setProperty('--red-dark-lime',bright?'#7f0a10':'#f0937f');
+document.documentElement.dataset.contrast=bright?'dark-words':'light-words';
+var tc=document.querySelector('meta[name="theme-color"]');if(tc)tc.setAttribute('content',p.bg);return bright}
+var sky=document.getElementById('skySwitch'),words=document.getElementById('skyWords'),out=document.getElementById('themeOut');
+var pos={day:0,auto:1,night:2};
+function autoWords(d,p){var b=brightOf(p.bg),h=d.getHours()+d.getMinutes()/60;
+if(b<=.25)return 'Auto follows the day. Dark right now.';
+if(h>=5&&h<9)return 'Auto follows the day. Dawn light right now.';
+if(h>=16&&h<20)return 'Auto follows the day. Dusk light right now.';
+return 'Auto follows the day. Light right now.'}
+function applyMode(){var p;
+if(mode==='day')p=paletteAt(12*60);
+else if(mode==='night')p=paletteAt(0);
+else{var d=new Date();p=paletteAt(d.getHours()*60+d.getMinutes());if(out)out.textContent=autoWords(d,p)}
+applyPalette(p);return p}
+function setTheme(name){mode=name;window.__twkTheme=(name==='auto')?null:name;
+if(sky)sky.dataset.pos=pos[name];
+document.body.dataset.mode=name;document.documentElement.dataset.mode=name;
+if(words)words.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.theme===name))});
+if(out&&name==='day')out.textContent='Bright all day.';
+if(out&&name==='night')out.textContent='Easy on your eyes at night.';
+applyMode();clearInterval(timer);if(name==='auto')timer=setInterval(applyMode,30000)}
+window.__twkPaint=applyMode;
+document.querySelectorAll('[data-theme]').forEach(function(b){b.addEventListener('click',function(){setTheme(b.dataset.theme)})});
+setTheme('auto');
+var btn=document.getElementById('menuBtn'),panel=document.getElementById('siteMenu'),scrim=document.getElementById('menuScrim');
+function setOpen(open){if(panel)panel.classList.toggle('open',open);document.body.classList.toggle('m2-open',open);
+if(btn){btn.setAttribute('aria-expanded',String(open));btn.setAttribute('aria-label',open?'Close menu':'Open menu')}}
+if(btn&&panel)btn.addEventListener('click',function(){setOpen(!panel.classList.contains('open'))});
+if(scrim)scrim.addEventListener('click',function(){setOpen(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&panel&&panel.classList.contains('open')){setOpen(false);if(btn)btn.focus()}});
 var articles=[
 ["Nobody shouted about this free AI training. I checked the fine print.","Learn Free","verizon-free-ai-training.html","verizon ai training learn free course"],
 ["HubSpot Academy Free School, Checked","Learn Free","hubspot-academy-free-school.html","hubspot academy school courses learn"],
@@ -94,12 +265,10 @@ var articles=[
 ["Cash App Taxes says free. I checked where free stops.","Save Money","cash-app-taxes-free.html","cash app taxes tax free money"],
 ["Transit Royale, free if you cannot afford it","Save Money","transit-royale-in-philly.html","transit bus pass ride free money"]];
 var input=document.getElementById('menuSearch'),results=document.getElementById('menuResults');
-if(input&&results){input.addEventListener('input',function(){var q=input.value.trim().toLowerCase();if(!q){results.hidden=true;results.innerHTML='';return}
+if(input&&results){input.addEventListener('input',function(){var q=input.value.trim().toLowerCase();
+if(!q){results.className='m2-results';results.innerHTML='';return}
 var hits=articles.filter(function(a){return (a[0]+' '+a[1]+' '+a[3]).toLowerCase().indexOf(q)>-1});
-results.innerHTML=hits.length?hits.map(function(a){return '<li><a href="'+a[2]+'">'+a[0]+'<small>'+a[1]+'</small></a></li>'}).join(''):'<li class="menu-none">Nothing by that name yet. Try training, voices, taxes, or library card.</li>';
-results.hidden=false})}
-m.querySelectorAll('[data-theme]').forEach(function(btn){btn.addEventListener('click',function(){var v=btn.getAttribute('data-theme');window.__twkTheme=(v==='auto')?null:v;if(window.__twkPaint)window.__twkPaint();m.querySelectorAll('[data-theme]').forEach(function(x){x.setAttribute('aria-pressed',x===btn)})})});
-})();</script><script>(function(){var day={bg:'#f3ecd7',paper:'#fbf5e4',ink:'#171208',muted:'#453723',line:'#d5c6a2',soft:'#eadfc2',card:'#fbf5e4'},night={bg:'#14231e',paper:'#1a2b25',ink:'#eadfc8',muted:'#c4bda6',line:'#3a4f45',soft:'#20332c',card:'#1a2b25'},saved=null;
-function apply(){if(!window.__twkTheme)return;var v=window.__twkTheme==='day'?day:night,r=document.documentElement.style;if(!saved){saved={};for(var k in v)saved[k]=r.getPropertyValue('--'+k)}for(var k in v)r.setProperty('--'+k,v[k]);var tc=document.querySelector('meta[name="theme-color"]');if(tc)tc.setAttribute('content',v.bg)}
-window.__twkPaint=function(){if(!window.__twkTheme){if(saved){var r=document.documentElement.style;for(var k in saved)r.setProperty('--'+k,saved[k]);saved=null}return}apply()};
-setInterval(apply,5000);})();</script></body></html>
+results.innerHTML=hits.length?hits.map(function(a){return '<li><a role="option" href="'+a[2]+'">'+a[0]+'</a></li>'}).join(''):'<li class="m2-none">I have not checked that one yet. Try a plainer word.</li>';
+results.className='m2-results show'})}
+})();
+</script></body></html>
